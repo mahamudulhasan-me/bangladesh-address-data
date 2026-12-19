@@ -1,0 +1,22 @@
+{
+  "name": "bangladesh-address-data",
+  "version": "0.1.0",
+  "description": "Bangladesh divisions, districts, upazilas and city corporations with English and Bangla names, BBS codes, JSON and CSV.",
+  "type": "module",
+  "license": "MIT",
+  "main": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": { "types": "./src/index.d.ts", "default": "./src/index.mjs" },
+    "./data/*.json": "./data/*.json",
+    "./data/csv/*.csv": "./data/csv/*.csv"
+  },
+  "files": ["data", "src", "examples", "README.md", "LICENSE", "NOTICE.md"],
+  "scripts": {
+    "test": "node scripts/validate.mjs && node --test tests/search.test.mjs && python3 -m unittest discover -s tests -p 'test_*.py'",
+    "validate": "node scripts/validate.mjs",
+    "build": "python3 scripts/build.py"
+  },
+  "keywords": ["bangladesh", "address", "division", "district", "upazila", "bangla", "open-data", "json", "csv"],
+  "engines": { "node": ">=20" }
+}
