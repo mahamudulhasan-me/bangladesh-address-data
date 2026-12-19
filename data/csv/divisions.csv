@@ -1,0 +1,9 @@
+id,pcode,type,admin_level,name_en,name_bn,slug,path,parent_id,latitude,longitude,area_sqkm
+BD10,BGD.001,division,1,Barishal,বরিশাল,barishal,barishal,,22.392843,90.406395,10669.287
+BD20,BGD.002,division,1,Chattogram,চট্টগ্রাম,chattogram,chattogram,,22.701308,91.705861,31135.466
+BD30,BGD.003,division,1,Dhaka,ঢাকা,dhaka,dhaka,,23.839021,90.242159,20426.532
+BD40,BGD.004,division,1,Khulna,খুলনা,khulna,khulna,,22.837718,89.304779,20606.904
+BD45,BGD.005,division,1,Mymensingh,ময়মনসিংহ,mymensingh,mymensingh,,24.84783,90.381745,10511.43
+BD50,BGD.006,division,1,Rajshahi,রাজশাহী,rajshahi,rajshahi,,24.589338,89.046363,18254.866
+BD55,BGD.007,division,1,Rangpur,রংপুর,rangpur,rangpur,,25.780421,89.054095,16242.632
+BD60,BGD.008,division,1,Sylhet,সিলেট,sylhet,sylhet,,24.715289,91.664713,12375.581

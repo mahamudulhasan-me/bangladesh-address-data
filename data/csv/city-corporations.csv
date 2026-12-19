@@ -1,0 +1,13 @@
+id,pcode,type,admin_level,name_en,name_bn,slug,path,parent_id,district_id,division_id,latitude,longitude,area_sqkm
+BD10065000,BGD.001.002.011,city_corporation,3,Barishal City Corporation,বরিশাল সিটি কর্পোরেশন,barishal-city-corporation,barishal/barishal/barishal-city-corporation,BD1006,BD1006,BD10,22.70207,90.342336,58.499
+BD20151600,BGD.002.004.016,city_corporation,3,Chattogram City Corporation,চট্টগ্রাম সিটি কর্পোরেশন,chattogram-city-corporation,chattogram/chattogram/chattogram-city-corporation,BD2015,BD2015,BD20,22.345521,91.808973,181.015
+BD20195000,BGD.002.005.018,city_corporation,3,Cumilla City Corporation,কুমিল্লা সিটি কর্পোরেশন,cumilla-city-corporation,chattogram/cumilla/cumilla-city-corporation,BD2019,BD2019,BD20,23.43375,91.183351,52.309
+BD30262000,BGD.003.001.006,city_corporation,3,Dhaka South City Corporation,ঢাকা দক্ষিণ সিটি কর্পোরেশন,dhaka-south-city-corporation,dhaka/dhaka/dhaka-south-city-corporation,BD3026,BD3026,BD30,23.726755,90.437424,98.937
+BD30262500,BGD.003.001.007,city_corporation,3,Dhaka North City Corporation,ঢাকা উত্তর সিটি কর্পোরেশন,dhaka-north-city-corporation,dhaka/dhaka/dhaka-north-city-corporation,BD3026,BD3026,BD30,23.820778,90.406191,205.295
+BD30333300,BGD.003.003.006,city_corporation,3,Gazipur City Corporation,গাজীপুর সিটি কর্পোরেশন,gazipur-city-corporation,dhaka/gazipur/gazipur-city-corporation,BD3033,BD3033,BD30,23.983191,90.38474,319.661
+BD30674400,BGD.003.009.006,city_corporation,3,Narayanganj City Corporation,নারায়ণগঞ্জ সিটি কর্পোরেশন,narayanganj-city-corporation,dhaka/narayanganj/narayanganj-city-corporation,BD3067,BD3067,BD30,23.652714,90.510362,48.714
+BD40473300,BGD.004.005.010,city_corporation,3,Khulna City Corporation,খুলনা সিটি কর্পোরেশন,khulna-city-corporation,khulna/khulna/khulna-city-corporation,BD4047,BD4047,BD40,22.837318,89.541144,46.618
+BD45614000,BGD.005.002.014,city_corporation,3,Mymensingh City Corporation,ময়মনসিংহ সিটি কর্পোরেশন,mymensingh-city-corporation,mymensingh/mymensingh/mymensingh-city-corporation,BD4561,BD4561,BD45,24.749811,90.405808,99.276
+BD50816600,BGD.006.007.010,city_corporation,3,Rajshahi City Corporation,রাজশাহী সিটি কর্পোরেশন,rajshahi-city-corporation,rajshahi/rajshahi/rajshahi-city-corporation,BD5081,BD5081,BD50,24.380773,88.608748,46.477
+BD55857500,BGD.007.007.009,city_corporation,3,Rangpur City Corporation,রংপুর সিটি কর্পোরেশন,rangpur-city-corporation,rangpur/rangpur/rangpur-city-corporation,BD5585,BD5585,BD55,25.753226,89.244234,207.295
+BD60915000,BGD.008.004.014,city_corporation,3,Sylhet City Corporation,সিলেট সিটি কর্পোরেশন,sylhet-city-corporation,sylhet/sylhet/sylhet-city-corporation,BD6091,BD6091,BD60,24.894932,91.871795,27.052

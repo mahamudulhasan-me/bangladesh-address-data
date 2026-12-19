@@ -1,0 +1,496 @@
+id,pcode,type,admin_level,name_en,name_bn,slug,path,parent_id,district_id,division_id,latitude,longitude,area_sqkm
+BD10040009,BGD.001.001.001,upazila,3,Amtali,আমতলী,amtali,barishal/barguna/amtali,BD1004,BD1004,BD10,22.146503,90.270037,309.907
+BD10040019,BGD.001.001.002,upazila,3,Bamna,বামনা,bamna,barishal/barguna/bamna,BD1004,BD1004,BD10,22.27233,90.057296,99.623
+BD10040028,BGD.001.001.003,upazila,3,Barguna Sadar,বরগুনা সদর,barguna-sadar,barishal/barguna/barguna-sadar,BD1004,BD1004,BD10,22.12685,90.101696,375.012
+BD10040047,BGD.001.001.004,upazila,3,Betagi,বেতাগী,betagi,barishal/barguna/betagi,BD1004,BD1004,BD10,22.348185,90.14936,168.606
+BD10040085,BGD.001.001.005,upazila,3,Patharghata,পাথরঘাটা,patharghata,barishal/barguna/patharghata,BD1004,BD1004,BD10,22.08968,89.959429,256.303
+BD10040090,BGD.001.001.006,upazila,3,Taltali,তালতলি,taltali,barishal/barguna/taltali,BD1004,BD1004,BD10,21.967595,90.100588,214.776
+BD10060002,BGD.001.002.001,upazila,3,Agailjhara,আগৈলঝাড়া,agailjhara,barishal/barishal/agailjhara,BD1006,BD1006,BD10,22.967643,90.140472,158.246
+BD10060003,BGD.001.002.002,upazila,3,Babuganj,বাবুগঞ্জ,babuganj,barishal/barishal/babuganj,BD1006,BD1006,BD10,22.824616,90.312726,161.467
+BD10060007,BGD.001.002.003,upazila,3,Bakerganj,বাকেরগঞ্জ,bakerganj,barishal/barishal/bakerganj,BD1006,BD1006,BD10,22.554782,90.390075,404.02
+BD10060010,BGD.001.002.004,upazila,3,Banaripara,বানারীপাড়া,banaripara,barishal/barishal/banaripara,BD1006,BD1006,BD10,22.811187,90.129167,134.082
+BD10060032,BGD.001.002.005,upazila,3,Gaurnadi,গৌরনদী,gaurnadi,barishal/barishal/gaurnadi,BD1006,BD1006,BD10,22.969815,90.242853,147.9
+BD10060036,BGD.001.002.006,upazila,3,Hijla,হিজলা,hijla,barishal/barishal/hijla,BD1006,BD1006,BD10,22.962802,90.551824,363.339
+BD10060051,BGD.001.002.007,upazila,3,Barishal Sadar (Kotwali),বরিশাল সদর,barishal-sadar-kotwali,barishal/barishal/barishal-sadar-kotwali,BD1006,BD1006,BD10,22.714811,90.4096,242.853
+BD10060062,BGD.001.002.008,upazila,3,Mehendiganj,মেহেন্দিগঞ্জ,mehendiganj,barishal/barishal/mehendiganj,BD1006,BD1006,BD10,22.815971,90.519015,406.651
+BD10060069,BGD.001.002.009,upazila,3,Muladi,মুলাদী,muladi,barishal/barishal/muladi,BD1006,BD1006,BD10,22.955149,90.376,229.793
+BD10060094,BGD.001.002.010,upazila,3,Ujirpur,উজিরপুর,ujirpur,barishal/barishal/ujirpur,BD1006,BD1006,BD10,22.865749,90.164973,246.566
+BD10090018,BGD.001.003.001,upazila,3,Bhola Sadar,ভোলা সদর,bhola-sadar,barishal/bhola/bhola-sadar,BD1009,BD1009,BD10,22.707235,90.63054,435.534
+BD10090021,BGD.001.003.002,upazila,3,Borhanuddin,বোরহান উদ্দিন,borhanuddin,barishal/bhola/borhanuddin,BD1009,BD1009,BD10,22.485409,90.71538,286.8
+BD10090025,BGD.001.003.003,upazila,3,Charfasson,চরফ্যাশন,charfasson,barishal/bhola/charfasson,BD1009,BD1009,BD10,22.044862,90.724599,530.711
+BD10090029,BGD.001.003.004,upazila,3,Daulatkhan,দৌলতখান,daulatkhan,barishal/bhola/daulatkhan,BD1009,BD1009,BD10,22.642087,90.745479,306.555
+BD10090054,BGD.001.003.005,upazila,3,Lalmohan,লালমোহন,lalmohan,barishal/bhola/lalmohan,BD1009,BD1009,BD10,22.302344,90.77137,294.871
+BD10090065,BGD.001.003.006,upazila,3,Monpura,মনপুরা,monpura,barishal/bhola/monpura,BD1009,BD1009,BD10,22.222165,90.943081,98.162
+BD10090091,BGD.001.003.007,upazila,3,Tazumuddin,তজুমদ্দিন,tazumuddin,barishal/bhola/tazumuddin,BD1009,BD1009,BD10,22.452548,90.859818,236.552
+BD10420040,BGD.001.004.001,upazila,3,Jhalokathi Sadar,ঝালকাঠি সদর,jhalokathi-sadar,barishal/jhalokati/jhalokathi-sadar,BD1042,BD1042,BD10,22.679779,90.192753,203.979
+BD10420043,BGD.001.004.002,upazila,3,Kanthalia,কাঠালিয়া,kanthalia,barishal/jhalokati/kanthalia,BD1042,BD1042,BD10,22.419413,90.102061,158.614
+BD10420073,BGD.001.004.003,upazila,3,Nalchhity,নলছিটি,nalchhity,barishal/jhalokati/nalchhity,BD1042,BD1042,BD10,22.601028,90.27149,209.467
+BD10420084,BGD.001.004.004,upazila,3,Rajapur,রাজাপুর,rajapur,barishal/jhalokati/rajapur,BD1042,BD1042,BD10,22.549658,90.130944,163.645
+BD10780038,BGD.001.005.001,upazila,3,Bauphal,বাউফল,bauphal,barishal/patuakhali/bauphal,BD1078,BD1078,BD10,22.437347,90.546485,487.664
+BD10780052,BGD.001.005.002,upazila,3,Dashmina,দশমিনা,dashmina,barishal/patuakhali/dashmina,BD1078,BD1078,BD10,22.250761,90.554286,224.262
+BD10780055,BGD.001.005.003,upazila,3,Dumki,দুমকি,dumki,barishal/patuakhali/dumki,BD1078,BD1078,BD10,22.448255,90.37305,94.399
+BD10780057,BGD.001.005.004,upazila,3,Galachipa,গলাচিপা,galachipa,barishal/patuakhali/galachipa,BD1078,BD1078,BD10,22.147805,90.460518,432.614
+BD10780066,BGD.001.005.005,upazila,3,Kalapara,কলাপাড়া,kalapara,barishal/patuakhali/kalapara,BD1078,BD1078,BD10,21.933709,90.221687,442.238
+BD10780076,BGD.001.005.006,upazila,3,Mirzaganj,মির্জাগঞ্জ,mirzaganj,barishal/patuakhali/mirzaganj,BD1078,BD1078,BD10,22.355509,90.217406,176.445
+BD10780095,BGD.001.005.007,upazila,3,Patuakhali Sadar,পটুয়াখালী সদর,patuakhali-sadar,barishal/patuakhali/patuakhali-sadar,BD1078,BD1078,BD10,22.334533,90.329315,366.02
+BD10780097,BGD.001.005.008,upazila,3,Rangabali,রাঙ্গাবালী,rangabali,barishal/patuakhali/rangabali,BD1078,BD1078,BD10,21.93162,90.430461,279.562
+BD10790014,BGD.001.006.001,upazila,3,Bhandaria,ভান্ডারিয়া,bhandaria,barishal/pirojpur/bhandaria,BD1079,BD1079,BD10,22.451824,90.019748,165.805
+BD10790047,BGD.001.006.002,upazila,3,Kawkhali,কাউখালী,kawkhali,barishal/pirojpur/kawkhali,BD1079,BD1079,BD10,22.606251,90.05726,80.565
+BD10790058,BGD.001.006.003,upazila,3,Mathbaria,মঠবাড়ীয়া,mathbaria,barishal/pirojpur/mathbaria,BD1079,BD1079,BD10,22.282909,89.94928,342.547
+BD10790076,BGD.001.006.004,upazila,3,Nazirpur,নাজিরপুর,nazirpur,barishal/pirojpur/nazirpur,BD1079,BD1079,BD10,22.769937,89.974825,227.925
+BD10790080,BGD.001.006.005,upazila,3,Pirojpur Sadar,পিরোজপুর সদর,pirojpur-sadar,barishal/pirojpur/pirojpur-sadar,BD1079,BD1079,BD10,22.609202,89.979347,163.642
+BD10790087,BGD.001.006.006,upazila,3,Nesarabad (Swarupkathi),নেছারাবাদ,nesarabad-swarupkathi,barishal/pirojpur/nesarabad-swarupkathi,BD1079,BD1079,BD10,22.721425,90.085644,182.568
+BD10790090,BGD.001.006.007,upazila,3,Indurkani,ইন্দুরকানী,indurkani,barishal/pirojpur/indurkani,BD1079,BD1079,BD10,22.46621,89.965249,100.499
+BD20030004,BGD.002.001.001,upazila,3,Alikadam,আলীকদম,alikadam,chattogram/bandarban/alikadam,BD2003,BD2003,BD20,21.596186,92.403371,787.64
+BD20030014,BGD.002.001.002,upazila,3,Bandarban Sadar,বান্দরবান সদর,bandarban-sadar,chattogram/bandarban/bandarban-sadar,BD2003,BD2003,BD20,22.065455,92.232666,523.487
+BD20030051,BGD.002.001.003,upazila,3,Lama,লামা,lama,chattogram/bandarban/lama,BD2003,BD2003,BD20,21.810288,92.211562,703.622
+BD20030073,BGD.002.001.004,upazila,3,Naikkhongchhari,নাইক্ষ্যংছড়ি,naikkhongchhari,chattogram/bandarban/naikkhongchhari,BD2003,BD2003,BD20,21.471396,92.242977,530.964
+BD20030089,BGD.002.001.005,upazila,3,Rowangchhari,রোয়াংছড়ি,rowangchhari,chattogram/bandarban/rowangchhari,BD2003,BD2003,BD20,22.199403,92.35191,440.712
+BD20030091,BGD.002.001.006,upazila,3,Ruma,রুমা,ruma,chattogram/bandarban/ruma,BD2003,BD2003,BD20,22.007778,92.448552,634.437
+BD20030095,BGD.002.001.007,upazila,3,Thanchi,থানচি,thanchi,chattogram/bandarban/thanchi,BD2003,BD2003,BD20,21.642617,92.533262,995.486
+BD20120002,BGD.002.002.001,upazila,3,Akhaura,আখাউড়া,akhaura,chattogram/brahmanbaria/akhaura,BD2012,BD2012,BD20,23.840669,91.190189,92.178
+BD20120004,BGD.002.002.002,upazila,3,Banchharampur,বাঞ্ছারামপুর,banchharampur,chattogram/brahmanbaria/banchharampur,BD2012,BD2012,BD20,23.780534,90.807323,206.06
+BD20120007,BGD.002.002.003,upazila,3,Bijoynagar,বিজয়নগর,bijoynagar,chattogram/brahmanbaria/bijoynagar,BD2012,BD2012,BD20,23.99153,91.227368,226.188
+BD20120013,BGD.002.002.004,upazila,3,Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,brahmanbaria-sadar,chattogram/brahmanbaria/brahmanbaria-sadar,BD2012,BD2012,BD20,23.949931,91.115945,216.554
+BD20120033,BGD.002.002.005,upazila,3,Ashuganj,আশুগঞ্জ,ashuganj,chattogram/brahmanbaria/ashuganj,BD2012,BD2012,BD20,24.018142,91.018337,77.568
+BD20120063,BGD.002.002.006,upazila,3,Kasba,কসবা,kasba,chattogram/brahmanbaria/kasba,BD2012,BD2012,BD20,23.760868,91.131324,203.78
+BD20120085,BGD.002.002.007,upazila,3,Nabinagar,নবীনগর,nabinagar,chattogram/brahmanbaria/nabinagar,BD2012,BD2012,BD20,23.86327,90.979673,361.397
+BD20120090,BGD.002.002.008,upazila,3,Nasirnagar,নাসিরনগর,nasirnagar,chattogram/brahmanbaria/nasirnagar,BD2012,BD2012,BD20,24.18226,91.187125,315.862
+BD20120094,BGD.002.002.009,upazila,3,Sarail,সরাইল,sarail,chattogram/brahmanbaria/sarail,BD2012,BD2012,BD20,24.102509,91.113238,223.649
+BD20130022,BGD.002.003.001,upazila,3,Chandpur Sadar,চাঁদপুর সদর,chandpur-sadar,chattogram/chandpur/chandpur-sadar,BD2013,BD2013,BD20,23.231752,90.65137,319.577
+BD20130045,BGD.002.003.002,upazila,3,Faridganj,ফরিদগঞ্জ,faridganj,chattogram/chandpur/faridganj,BD2013,BD2013,BD20,23.144155,90.761904,235.404
+BD20130047,BGD.002.003.003,upazila,3,Haimchar,হাইমচর,haimchar,chattogram/chandpur/haimchar,BD2013,BD2013,BD20,23.076609,90.617166,167.77
+BD20130049,BGD.002.003.004,upazila,3,Hajiganj,হাজীগঞ্জ,hajiganj,chattogram/chandpur/hajiganj,BD2013,BD2013,BD20,23.257796,90.837478,191.486
+BD20130058,BGD.002.003.005,upazila,3,Kachua,কচুয়া,kachua,chattogram/chandpur/kachua,BD2013,BD2013,BD20,23.359265,90.882893,237.804
+BD20130076,BGD.002.003.006,upazila,3,Matlab Dakkhin,মতলব দক্ষিণ,matlab-dakkhin,chattogram/chandpur/matlab-dakkhin,BD2013,BD2013,BD20,23.348151,90.747309,130.222
+BD20130079,BGD.002.003.007,upazila,3,Matlab Uttar,মতলব উত্তর,matlab-uttar,chattogram/chandpur/matlab-uttar,BD2013,BD2013,BD20,23.410135,90.641063,283.233
+BD20130095,BGD.002.003.008,upazila,3,Shahrasti,শাহরাস্তি	,shahrasti,chattogram/chandpur/shahrasti,BD2013,BD2013,BD20,23.205879,90.956917,154.333
+BD20150004,BGD.002.004.001,upazila,3,Anwara,আনোয়ারা,anwara,chattogram/chattogram/anwara,BD2015,BD2015,BD20,22.197574,91.878693,154.278
+BD20150008,BGD.002.004.002,upazila,3,Banshkhali,বাঁশখালী,banshkhali,chattogram/chattogram/banshkhali,BD2015,BD2015,BD20,22.017271,91.938099,352.211
+BD20150012,BGD.002.004.003,upazila,3,Boalkhali,বোয়ালখালী,boalkhali,chattogram/chattogram/boalkhali,BD2015,BD2015,BD20,22.377295,91.966221,139.406
+BD20150018,BGD.002.004.004,upazila,3,Chandanaish,চন্দনাইশ,chandanaish,chattogram/chattogram/chandanaish,BD2015,BD2015,BD20,22.212399,92.06454,199.865
+BD20150033,BGD.002.004.005,upazila,3,Fatikchhari,ফটিকছড়ি,fatikchhari,chattogram/chattogram/fatikchhari,BD2015,BD2015,BD20,22.755458,91.748867,763.361
+BD20150037,BGD.002.004.006,upazila,3,Hathazari,হাটহাজারী,hathazari,chattogram/chattogram/hathazari,BD2015,BD2015,BD20,22.526199,91.79785,228.09
+BD20150039,BGD.002.004.007,upazila,3,Karnaphuli,কর্ণফুলী,karnaphuli,chattogram/chattogram/karnaphuli,BD2015,BD2015,BD20,22.287196,91.846012,50.718
+BD20150047,BGD.002.004.008,upazila,3,Lohagara,লোহাগাড়া,lohagara,chattogram/chattogram/lohagara,BD2015,BD2015,BD20,21.986074,92.112049,260.076
+BD20150053,BGD.002.004.009,upazila,3,Mirsarai,মীরসরাই,mirsarai,chattogram/chattogram/mirsarai,BD2015,BD2015,BD20,22.80385,91.547561,434.909
+BD20150061,BGD.002.004.010,upazila,3,Patiya,পটিয়া,patiya,chattogram/chattogram/patiya,BD2015,BD2015,BD20,22.293142,91.987421,253.616
+BD20150070,BGD.002.004.011,upazila,3,Rangunia,রাঙ্গুনিয়া,rangunia,chattogram/chattogram/rangunia,BD2015,BD2015,BD20,22.466178,92.068347,354.217
+BD20150074,BGD.002.004.012,upazila,3,Raozan,রাউজান,raozan,chattogram/chattogram/raozan,BD2015,BD2015,BD20,22.519651,91.917279,243.844
+BD20150078,BGD.002.004.013,upazila,3,Sandwip,সন্দ্বীপ,sandwip,chattogram/chattogram/sandwip,BD2015,BD2015,BD20,22.510617,91.457879,263.855
+BD20150082,BGD.002.004.014,upazila,3,Satkania,সাতকানিয়া,satkania,chattogram/chattogram/satkania,BD2015,BD2015,BD20,22.105926,92.059509,276.312
+BD20150086,BGD.002.004.015,upazila,3,Sitakunda,সীতাকুন্ড,sitakunda,chattogram/chattogram/sitakunda,BD2015,BD2015,BD20,22.543032,91.656901,236.456
+BD20190009,BGD.002.005.001,upazila,3,Barura,বরুড়া,barura,chattogram/cumilla/barura,BD2019,BD2019,BD20,23.356885,91.040026,246.517
+BD20190015,BGD.002.005.002,upazila,3,Brahmanpara,ব্রাহ্মণপাড়া,brahmanpara,chattogram/cumilla/brahmanpara,BD2019,BD2019,BD20,23.647011,91.095958,129.775
+BD20190018,BGD.002.005.003,upazila,3,Burichang,বুড়িচং,burichang,chattogram/cumilla/burichang,BD2019,BD2019,BD20,23.535183,91.116872,173.914
+BD20190027,BGD.002.005.004,upazila,3,Chandina,চান্দিনা,chandina,chattogram/cumilla/chandina,BD2019,BD2019,BD20,23.446279,90.944815,200.02
+BD20190031,BGD.002.005.005,upazila,3,Chauddagram,চৌদ্দগ্রাম,chauddagram,chattogram/cumilla/chauddagram,BD2019,BD2019,BD20,23.221837,91.279694,259.069
+BD20190033,BGD.002.005.006,upazila,3,Sadar Dakkhin,সদর দক্ষিণ,sadar-dakkhin,chattogram/cumilla/sadar-dakkhin,BD2019,BD2019,BD20,23.388335,91.202211,113.045
+BD20190036,BGD.002.005.007,upazila,3,Daudkandi,দাউদকান্দি,daudkandi,chattogram/cumilla/daudkandi,BD2019,BD2019,BD20,23.502938,90.773102,218.975
+BD20190040,BGD.002.005.008,upazila,3,Debidwar,দেবিদ্বার,debidwar,chattogram/cumilla/debidwar,BD2019,BD2019,BD20,23.579748,90.998086,239.266
+BD20190054,BGD.002.005.009,upazila,3,Homna,হোমনা,homna,chattogram/cumilla/homna,BD2019,BD2019,BD20,23.680002,90.811499,124.145
+BD20190067,BGD.002.005.010,upazila,3,Adarsha Sadar,কুমিল্লা আদর্শ সদর,adarsha-sadar,chattogram/cumilla/adarsha-sadar,BD2019,BD2019,BD20,23.479775,91.156745,109.262
+BD20190072,BGD.002.005.011,upazila,3,Laksam,লাকসাম,laksam,chattogram/cumilla/laksam,BD2019,BD2019,BD20,23.231444,91.104876,140.603
+BD20190073,BGD.002.005.012,upazila,3,Lalmai,লালমাই,lalmai,chattogram/cumilla/lalmai,BD2019,BD2019,BD20,23.297666,91.159441,120.063
+BD20190074,BGD.002.005.013,upazila,3,Manoharganj,মনোহরগঞ্জ,manoharganj,chattogram/cumilla/manoharganj,BD2019,BD2019,BD20,23.13847,91.066707,163.346
+BD20190075,BGD.002.005.014,upazila,3,Meghna,মেঘনা,meghna,chattogram/cumilla/meghna,BD2019,BD2019,BD20,23.62584,90.690212,110.012
+BD20190081,BGD.002.005.015,upazila,3,Muradnagar,মুরাদনগর,muradnagar,chattogram/cumilla/muradnagar,BD2019,BD2019,BD20,23.678096,90.942812,341.716
+BD20190087,BGD.002.005.016,upazila,3,Nangalkot,নাঙ্গলকোট,nangalkot,chattogram/cumilla/nangalkot,BD2019,BD2019,BD20,23.140252,91.209099,235.25
+BD20190094,BGD.002.005.017,upazila,3,Titas,তিতাস,titas,chattogram/cumilla/titas,BD2019,BD2019,BD20,23.590906,90.79551,110.82
+BD20220016,BGD.002.006.001,upazila,3,Chakaria,চকরিয়া,chakaria,chattogram/coxs-bazar/chakaria,BD2022,BD2022,BD20,21.741109,92.051734,485.259
+BD20220024,BGD.002.006.002,upazila,3,Coxs Bazar Sadar,কক্সবাজার সদর,coxs-bazar-sadar,chattogram/coxs-bazar/coxs-bazar-sadar,BD2022,BD2022,BD20,21.466115,92.015643,115.565
+BD20220032,BGD.002.006.003,upazila,3,Eidgaon,ঈদগাঁও,eidgaon,chattogram/coxs-bazar/eidgaon,BD2022,BD2022,BD20,21.555821,92.059158,87.48
+BD20220045,BGD.002.006.004,upazila,3,Kutubdia,কুতুবদিয়া,kutubdia,chattogram/coxs-bazar/kutubdia,BD2022,BD2022,BD20,21.838007,91.862545,65.422
+BD20220049,BGD.002.006.005,upazila,3,Maheshkhali,মহেশখালী,maheshkhali,chattogram/coxs-bazar/maheshkhali,BD2022,BD2022,BD20,21.607189,91.919559,233.107
+BD20220056,BGD.002.006.006,upazila,3,Pekua,পেকুয়া,pekua,chattogram/coxs-bazar/pekua,BD2022,BD2022,BD20,21.815939,91.944745,123.946
+BD20220066,BGD.002.006.007,upazila,3,Ramu,রামু,ramu,chattogram/coxs-bazar/ramu,BD2022,BD2022,BD20,21.438788,92.120364,382.627
+BD20220090,BGD.002.006.008,upazila,3,Teknaf,টেকনাফ,teknaf,chattogram/coxs-bazar/teknaf,BD2022,BD2022,BD20,20.969251,92.237068,277.385
+BD20220094,BGD.002.006.009,upazila,3,Ukhia,উখিয়া,ukhia,chattogram/coxs-bazar/ukhia,BD2022,BD2022,BD20,21.228063,92.115336,254.429
+BD20300014,BGD.002.007.001,upazila,3,Chhagalnaiya,ছাগলনাইয়া,chhagalnaiya,chattogram/feni/chhagalnaiya,BD2030,BD2030,BD20,23.020169,91.506511,131.821
+BD20300025,BGD.002.007.002,upazila,3,Daganbhuiyan,দাগনভূঞা,daganbhuiyan,chattogram/feni/daganbhuiyan,BD2030,BD2030,BD20,22.972026,91.299971,141.077
+BD20300029,BGD.002.007.003,upazila,3,Feni Sadar,ফেনী সদর,feni-sadar,chattogram/feni/feni-sadar,BD2030,BD2030,BD20,22.990713,91.415857,214.332
+BD20300041,BGD.002.007.004,upazila,3,Fulgazi,ফুলগাজী,fulgazi,chattogram/feni/fulgazi,BD2030,BD2030,BD20,23.118465,91.441644,103.173
+BD20300051,BGD.002.007.005,upazila,3,Parashuram,পরশুরাম,parashuram,chattogram/feni/parashuram,BD2030,BD2030,BD20,23.202442,91.438492,101.28
+BD20300094,BGD.002.007.006,upazila,3,Sonagazi,সোনাগাজী,sonagazi,chattogram/feni/sonagazi,BD2030,BD2030,BD20,22.85375,91.396878,208.11
+BD20460043,BGD.002.008.001,upazila,3,Dighinala,দিঘীনালা,dighinala,chattogram/khagrachhari/dighinala,BD2046,BD2046,BD20,23.415796,92.059004,877.971
+BD20460047,BGD.002.008.002,upazila,3,Guimara,গুইমারা,guimara,chattogram/khagrachhari/guimara,BD2046,BD2046,BD20,22.958161,91.922641,224.851
+BD20460049,BGD.002.008.003,upazila,3,Khagrachhari Sadar,খাগড়াছড়ি সদর,khagrachhari-sadar,chattogram/khagrachhari/khagrachhari-sadar,BD2046,BD2046,BD20,23.158403,91.998341,271.317
+BD20460061,BGD.002.008.004,upazila,3,Lakkhichhari,লক্ষীছড়ি,lakkhichhari,chattogram/khagrachhari/lakkhichhari,BD2046,BD2046,BD20,22.783616,91.931079,210.79
+BD20460065,BGD.002.008.005,upazila,3,Mahalchhari,মহালছড়ি,mahalchhari,chattogram/khagrachhari/mahalchhari,BD2046,BD2046,BD20,22.983506,92.049455,234.113
+BD20460067,BGD.002.008.006,upazila,3,Manikchhari,মানিকছড়ি,manikchhari,chattogram/khagrachhari/manikchhari,BD2046,BD2046,BD20,22.851869,91.82678,181.718
+BD20460070,BGD.002.008.007,upazila,3,Matiranga,মাটিরাঙ্গা,matiranga,chattogram/khagrachhari/matiranga,BD2046,BD2046,BD20,23.162685,91.854911,469.127
+BD20460077,BGD.002.008.008,upazila,3,Panchhari,পানছড়ি,panchhari,chattogram/khagrachhari/panchhari,BD2046,BD2046,BD20,23.342187,91.924587,344.228
+BD20460080,BGD.002.008.009,upazila,3,Ramgarh,রামগড়,ramgarh,chattogram/khagrachhari/ramgarh,BD2046,BD2046,BD20,22.954037,91.77613,148.869
+BD20510033,BGD.002.009.001,upazila,3,Kamalnagar,কমলনগর,kamalnagar,chattogram/lakshmipur/kamalnagar,BD2051,BD2051,BD20,22.757436,90.853751,237.19
+BD20510043,BGD.002.009.002,upazila,3,Lakshmipur Sadar,লক্ষ্মীপুর সদর,lakshmipur-sadar,chattogram/lakshmipur/lakshmipur-sadar,BD2051,BD2051,BD20,22.911274,90.843898,553.021
+BD20510058,BGD.002.009.003,upazila,3,Raipur,রায়পুর,raipur,chattogram/lakshmipur/raipur,BD2051,BD2051,BD20,23.004694,90.731526,183.621
+BD20510065,BGD.002.009.004,upazila,3,Ramganj,রামগঞ্জ,ramganj,chattogram/lakshmipur/ramganj,BD2051,BD2051,BD20,23.096754,90.872726,169.42
+BD20510073,BGD.002.009.005,upazila,3,Ramgati,রামগতি,ramgati,chattogram/lakshmipur/ramgati,BD2051,BD2051,BD20,22.624904,90.922237,359.857
+BD20750007,BGD.002.010.001,upazila,3,Begumganj,বেগমগঞ্জ,begumganj,chattogram/noakhali/begumganj,BD2075,BD2075,BD20,22.93091,91.094259,237.249
+BD20750010,BGD.002.010.002,upazila,3,Chatkhil,চাটখিল,chatkhil,chattogram/noakhali/chatkhil,BD2075,BD2075,BD20,23.053334,90.963723,137.628
+BD20750021,BGD.002.010.003,upazila,3,Companiganj,কোম্পানীগঞ্জ,companiganj,chattogram/noakhali/companiganj,BD2075,BD2075,BD20,22.75866,91.300759,275.191
+BD20750036,BGD.002.010.004,upazila,3,Hatiya,হাতিয়া,hatiya,chattogram/noakhali/hatiya,BD2075,BD2075,BD20,22.348162,91.091405,510.271
+BD20750047,BGD.002.010.005,upazila,3,Kabirhat,কবিরহাট,kabirhat,chattogram/noakhali/kabirhat,BD2075,BD2075,BD20,22.810876,91.199332,136.625
+BD20750080,BGD.002.010.006,upazila,3,Senbag,সেনবাগ,senbag,chattogram/noakhali/senbag,BD2075,BD2075,BD20,22.990639,91.212674,165.806
+BD20750083,BGD.002.010.007,upazila,3,Sonaimuri,সোনাইমুড়ী,sonaimuri,chattogram/noakhali/sonaimuri,BD2075,BD2075,BD20,23.026294,91.077832,168.786
+BD20750085,BGD.002.010.008,upazila,3,Subarnachar,সুবর্ণচর,subarnachar,chattogram/noakhali/subarnachar,BD2075,BD2075,BD20,22.619235,91.156402,457.883
+BD20750087,BGD.002.010.009,upazila,3,Noakhali Sadar,নোয়াখালী সদর,noakhali-sadar,chattogram/noakhali/noakhali-sadar,BD2075,BD2075,BD20,22.808327,91.048709,348.996
+BD20840007,BGD.002.011.001,upazila,3,Baghaichhari,বাঘাইছড়ি,baghaichhari,chattogram/rangamati/baghaichhari,BD2084,BD2084,BD20,23.382807,92.237143,1455.703
+BD20840021,BGD.002.011.002,upazila,3,Barkal,বরকল,barkal,chattogram/rangamati/barkal,BD2084,BD2084,BD20,22.830959,92.346133,648.142
+BD20840025,BGD.002.011.003,upazila,3,Kawkhali,কাউখালী,kawkhali,chattogram/rangamati/kawkhali,BD2084,BD2084,BD20,22.623489,92.012271,237.913
+BD20840029,BGD.002.011.004,upazila,3,Belaichhari,বিলাইছড়ি,belaichhari,chattogram/rangamati/belaichhari,BD2084,BD2084,BD20,22.257413,92.48314,736.035
+BD20840036,BGD.002.011.005,upazila,3,Kaptai,কাপ্তাই,kaptai,chattogram/rangamati/kaptai,BD2084,BD2084,BD20,22.462367,92.201663,252.578
+BD20840047,BGD.002.011.006,upazila,3,Jurachhari,জুরাছড়ি,jurachhari,chattogram/rangamati/jurachhari,BD2084,BD2084,BD20,22.559309,92.455496,635.026
+BD20840058,BGD.002.011.007,upazila,3,Langadu,লংগদু,langadu,chattogram/rangamati/langadu,BD2084,BD2084,BD20,22.97009,92.216655,494.224
+BD20840075,BGD.002.011.008,upazila,3,Naniarchar,নানিয়ারচর,naniarchar,chattogram/rangamati/naniarchar,BD2084,BD2084,BD20,22.833655,92.072635,336.538
+BD20840078,BGD.002.011.009,upazila,3,Rajasthali,রাজস্থলী,rajasthali,chattogram/rangamati/rajasthali,BD2084,BD2084,BD20,22.371584,92.244579,148.227
+BD20840087,BGD.002.011.010,upazila,3,Rangamati Sadar,রাঙ্গামাটি সদর,rangamati-sadar,chattogram/rangamati/rangamati-sadar,BD2084,BD2084,BD20,22.645122,92.201364,621.79
+BD30260014,BGD.003.001.001,upazila,3,Dhamrai,ধামরাই,dhamrai,dhaka/dhaka/dhamrai,BD3026,BD3026,BD30,23.938978,90.140803,305.368
+BD30260018,BGD.003.001.002,upazila,3,Dohar,দোহার,dohar,dhaka/dhaka/dohar,BD3026,BD3026,BD30,23.60158,90.108406,142.778
+BD30260038,BGD.003.001.003,upazila,3,Keraniganj,কেরাণীগঞ্জ,keraniganj,dhaka/dhaka/keraniganj,BD3026,BD3026,BD30,23.694331,90.343658,183.81
+BD30260062,BGD.003.001.004,upazila,3,Nawabganj,নবাবগঞ্জ,nawabganj,dhaka/dhaka/nawabganj,BD3026,BD3026,BD30,23.672426,90.160801,248.121
+BD30260072,BGD.003.001.005,upazila,3,Savar,সাভার,savar,dhaka/dhaka/savar,BD3026,BD3026,BD30,23.879951,90.280571,285.479
+BD30290003,BGD.003.002.001,upazila,3,Alfadanga,আলফাডাঙ্গা,alfadanga,dhaka/faridpur/alfadanga,BD3029,BD3029,BD30,23.295135,89.67033,130.135
+BD30290010,BGD.003.002.002,upazila,3,Bhanga,ভাঙ্গা,bhanga,dhaka/faridpur/bhanga,BD3029,BD3029,BD30,23.3891,90.010002,218.43
+BD30290018,BGD.003.002.003,upazila,3,Boalmari,বোয়ালমারী,boalmari,dhaka/faridpur/boalmari,BD3029,BD3029,BD30,23.398676,89.692422,262.795
+BD30290021,BGD.003.002.004,upazila,3,Char Bhadrasan,চরভদ্রাসন,char-bhadrasan,dhaka/faridpur/char-bhadrasan,BD3029,BD3029,BD30,23.590051,89.980127,136.931
+BD30290047,BGD.003.002.005,upazila,3,Faridpur Sadar,ফরিদপুর সদর,faridpur-sadar,dhaka/faridpur/faridpur-sadar,BD3029,BD3029,BD30,23.597431,89.812724,394.409
+BD30290056,BGD.003.002.006,upazila,3,Madhukhali,মধুখালী,madhukhali,dhaka/faridpur/madhukhali,BD3029,BD3029,BD30,23.5411,89.611128,236.853
+BD30290062,BGD.003.002.007,upazila,3,Nagarkanda,নগরকান্দা,nagarkanda,dhaka/faridpur/nagarkanda,BD3029,BD3029,BD30,23.434332,89.895622,193.994
+BD30290084,BGD.003.002.008,upazila,3,Sadarpur,সদরপুর,sadarpur,dhaka/faridpur/sadarpur,BD3029,BD3029,BD30,23.498412,90.050925,274.032
+BD30290090,BGD.003.002.009,upazila,3,Saltha,সালথা,saltha,dhaka/faridpur/saltha,BD3029,BD3029,BD30,23.418045,89.800786,190.064
+BD30330030,BGD.003.003.001,upazila,3,Gazipur Sadar,গাজীপুর সদর,gazipur-sadar,dhaka/gazipur/gazipur-sadar,BD3033,BD3033,BD30,24.084861,90.424756,137.989
+BD30330032,BGD.003.003.002,upazila,3,Kaliakair,কালিয়াকৈর,kaliakair,dhaka/gazipur/kaliakair,BD3033,BD3033,BD30,24.102214,90.265552,311.395
+BD30330034,BGD.003.003.003,upazila,3,Kaliganj,কালীগঞ্জ,kaliganj,dhaka/gazipur/kaliganj,BD3033,BD3033,BD30,23.964818,90.555228,221.865
+BD30330036,BGD.003.003.004,upazila,3,Kapasia,কাপাসিয়া,kapasia,dhaka/gazipur/kapasia,BD3033,BD3033,BD30,24.147795,90.60046,361.829
+BD30330086,BGD.003.003.005,upazila,3,Sreepur,শ্রীপুর,sreepur,dhaka/gazipur/sreepur,BD3033,BD3033,BD30,24.205809,90.44363,462.035
+BD30350032,BGD.003.004.001,upazila,3,Gopalganj Sadar,গোপালগঞ্জ সদর,gopalganj-sadar,dhaka/gopalganj/gopalganj-sadar,BD3035,BD3035,BD30,23.060562,89.847674,383.238
+BD30350043,BGD.003.004.002,upazila,3,Kashiani,কাশিয়ানী,kashiani,dhaka/gopalganj/kashiani,BD3035,BD3035,BD30,23.191313,89.79519,291.528
+BD30350051,BGD.003.004.003,upazila,3,Kotalipara,কোটালীপাড়া,kotalipara,dhaka/gopalganj/kotalipara,BD3035,BD3035,BD30,23.010519,90.020199,368.758
+BD30350058,BGD.003.004.004,upazila,3,Muksudpur,মুকসুদপুর,muksudpur,dhaka/gopalganj/muksudpur,BD3035,BD3035,BD30,23.266149,89.915757,310.989
+BD30350091,BGD.003.004.005,upazila,3,Tungipara,টুংগীপাড়া,tungipara,dhaka/gopalganj/tungipara,BD3035,BD3035,BD30,22.923595,89.902235,131.4
+BD30480002,BGD.003.005.001,upazila,3,Austagram,অষ্টগ্রাম,austagram,dhaka/kishoreganj/austagram,BD3048,BD3048,BD30,24.323587,91.122496,303.037
+BD30480006,BGD.003.005.002,upazila,3,Bajitpur,বাজিতপুর,bajitpur,dhaka/kishoreganj/bajitpur,BD3048,BD3048,BD30,24.226622,90.948464,188.667
+BD30480011,BGD.003.005.003,upazila,3,Bhairab,ভৈরব,bhairab,dhaka/kishoreganj/bhairab,BD3048,BD3048,BD30,24.102211,90.981204,118.903
+BD30480027,BGD.003.005.004,upazila,3,Hossainpur,হোসেনপুর,hossainpur,dhaka/kishoreganj/hossainpur,BD3048,BD3048,BD30,24.448328,90.663354,120.782
+BD30480033,BGD.003.005.005,upazila,3,Itna,ইটনা,itna,dhaka/kishoreganj/itna,BD3048,BD3048,BD30,24.550933,91.08405,390.177
+BD30480042,BGD.003.005.006,upazila,3,Karimganj,করিমগঞ্জ,karimganj,dhaka/kishoreganj/karimganj,BD3048,BD3048,BD30,24.45434,90.896353,199.652
+BD30480045,BGD.003.005.007,upazila,3,Katiadi,কটিয়াদী,katiadi,dhaka/kishoreganj/katiadi,BD3048,BD3048,BD30,24.295219,90.820847,215.653
+BD30480049,BGD.003.005.008,upazila,3,Kishoreganj Sadar,কিশোরগঞ্জ সদর,kishoreganj-sadar,dhaka/kishoreganj/kishoreganj-sadar,BD3048,BD3048,BD30,24.42595,90.783256,177.073
+BD30480054,BGD.003.005.009,upazila,3,Kuliarchar,কুলিয়ারচর,kuliarchar,dhaka/kishoreganj/kuliarchar,BD3048,BD3048,BD30,24.153111,90.886613,105.016
+BD30480059,BGD.003.005.010,upazila,3,Mithamain,মিঠামইন,mithamain,dhaka/kishoreganj/mithamain,BD3048,BD3048,BD30,24.433149,91.110901,221.866
+BD30480076,BGD.003.005.011,upazila,3,Nikli,নিকলী,nikli,dhaka/kishoreganj/nikli,BD3048,BD3048,BD30,24.338281,90.960938,201.312
+BD30480079,BGD.003.005.012,upazila,3,Pakundia,পাকুন্দিয়া,pakundia,dhaka/kishoreganj/pakundia,BD3048,BD3048,BD30,24.321489,90.693661,176.052
+BD30480092,BGD.003.005.013,upazila,3,Tarail,তাড়াইল,tarail,dhaka/kishoreganj/tarail,BD3048,BD3048,BD30,24.550871,90.890539,144.864
+BD30540018,BGD.003.006.001,upazila,3,Dasar,ডাসার,dasar,dhaka/madaripur/dasar,BD3054,BD3054,BD30,23.092038,90.160684,78.734
+BD30540040,BGD.003.006.002,upazila,3,Kalkini,কালকিনি,kalkini,dhaka/madaripur/kalkini,BD3054,BD3054,BD30,23.067021,90.28068,208.868
+BD30540054,BGD.003.006.003,upazila,3,Madaripur Sadar,মাদারীপুর সদর,madaripur-sadar,dhaka/madaripur/madaripur-sadar,BD3054,BD3054,BD30,23.19122,90.178397,263.254
+BD30540080,BGD.003.006.004,upazila,3,Rajoir,রাজৈর,rajoir,dhaka/madaripur/rajoir,BD3054,BD3054,BD30,23.20208,90.03857,236.634
+BD30540087,BGD.003.006.005,upazila,3,Shibchar,শিবচর,shibchar,dhaka/madaripur/shibchar,BD3054,BD3054,BD30,23.3732,90.17595,366.36
+BD30560010,BGD.003.007.001,upazila,3,Daulatpur,দৌলতপুর,daulatpur,dhaka/manikganj/daulatpur,BD3056,BD3056,BD30,23.956194,89.798638,210.606
+BD30560022,BGD.003.007.002,upazila,3,Ghior,ঘিওর,ghior,dhaka/manikganj/ghior,BD3056,BD3056,BD30,23.874414,89.903882,145.576
+BD30560028,BGD.003.007.003,upazila,3,Harirampur,হরিরামপুর,harirampur,dhaka/manikganj/harirampur,BD3056,BD3056,BD30,23.720667,89.945878,263.473
+BD30560046,BGD.003.007.004,upazila,3,Manikganj Sadar,মানিকগঞ্জ সদর,manikganj-sadar,dhaka/manikganj/manikganj-sadar,BD3056,BD3056,BD30,23.836655,90.029953,217.761
+BD30560070,BGD.003.007.005,upazila,3,Saturia,সাটুরিয়া,saturia,dhaka/manikganj/saturia,BD3056,BD3056,BD30,23.958479,90.001042,138.703
+BD30560078,BGD.003.007.006,upazila,3,Shibalay,শিবালয়,shibalay,dhaka/manikganj/shibalay,BD3056,BD3056,BD30,23.838374,89.810829,198.91
+BD30560082,BGD.003.007.007,upazila,3,Singair,সিংগাইর,singair,dhaka/manikganj/singair,BD3056,BD3056,BD30,23.783363,90.154041,218.447
+BD30590024,BGD.003.008.001,upazila,3,Gazaria,গজারিয়া,gazaria,dhaka/munshiganj/gazaria,BD3059,BD3059,BD30,23.547226,90.629019,137.29
+BD30590044,BGD.003.008.002,upazila,3,Louhajang,লৌহজং,louhajang,dhaka/munshiganj/louhajang,BD3059,BD3059,BD30,23.46916,90.343532,139.846
+BD30590056,BGD.003.008.003,upazila,3,Munshiganj Sadar,মুন্সিগঞ্জ সদর,munshiganj-sadar,dhaka/munshiganj/munshiganj-sadar,BD3059,BD3059,BD30,23.487467,90.526072,162.347
+BD30590074,BGD.003.008.004,upazila,3,Sirajdikhan,সিরাজদিখান,sirajdikhan,dhaka/munshiganj/sirajdikhan,BD3059,BD3059,BD30,23.597645,90.358025,179.356
+BD30590084,BGD.003.008.005,upazila,3,Sreenagar,শ্রীনগর,sreenagar,dhaka/munshiganj/sreenagar,BD3059,BD3059,BD30,23.546373,90.263582,201.083
+BD30590094,BGD.003.008.006,upazila,3,Tongibari,টংগীবাড়ি,tongibari,dhaka/munshiganj/tongibari,BD3059,BD3059,BD30,23.474791,90.452755,113.63
+BD30670002,BGD.003.009.001,upazila,3,Araihazar,আড়াইহাজার,araihazar,dhaka/narayanganj/araihazar,BD3067,BD3067,BD30,23.764323,90.669362,179.112
+BD30670004,BGD.003.009.002,upazila,3,Sonargaon,সোনারগাঁ,sonargaon,dhaka/narayanganj/sonargaon,BD3067,BD3067,BD30,23.674654,90.594301,180.206
+BD30670006,BGD.003.009.003,upazila,3,Bandar,বন্দর,bandar,dhaka/narayanganj/bandar,BD3067,BD3067,BD30,23.640942,90.545506,44.836
+BD30670058,BGD.003.009.004,upazila,3,Narayanganj Sadar,নারায়নগঞ্জ সদর,narayanganj-sadar,dhaka/narayanganj/narayanganj-sadar,BD3067,BD3067,BD30,23.612703,90.469672,68.642
+BD30670068,BGD.003.009.005,upazila,3,Rupganj,রূপগঞ্জ,rupganj,dhaka/narayanganj/rupganj,BD3067,BD3067,BD30,23.812425,90.540029,184.852
+BD30680007,BGD.003.010.001,upazila,3,Belabo,বেলাবো,belabo,dhaka/narsingdi/belabo,BD3068,BD3068,BD30,24.101457,90.848732,120.242
+BD30680052,BGD.003.010.002,upazila,3,Manohardi,মনোহরদী,manohardi,dhaka/narsingdi/manohardi,BD3068,BD3068,BD30,24.1608,90.730763,194.086
+BD30680060,BGD.003.010.003,upazila,3,Narsingdi Sadar,নরসিংদী সদর,narsingdi-sadar,dhaka/narsingdi/narsingdi-sadar,BD3068,BD3068,BD30,23.869119,90.708023,222.635
+BD30680063,BGD.003.010.004,upazila,3,Palash,পলাশ,palash,dhaka/narsingdi/palash,BD3068,BD3068,BD30,23.95637,90.649908,95.007
+BD30680064,BGD.003.010.005,upazila,3,Raipura,রায়পুরা,raipura,dhaka/narsingdi/raipura,BD3068,BD3068,BD30,23.961946,90.872091,322.038
+BD30680076,BGD.003.010.006,upazila,3,Shibpur,শিবপুর,shibpur,dhaka/narsingdi/shibpur,BD3068,BD3068,BD30,24.027648,90.747013,209.252
+BD30820007,BGD.003.011.001,upazila,3,Baliakandi,বালিয়াকান্দি,baliakandi,dhaka/rajbari/baliakandi,BD3082,BD3082,BD30,23.650638,89.551702,231.883
+BD30820029,BGD.003.011.002,upazila,3,Goalanda,গোয়ালন্দ,goalanda,dhaka/rajbari/goalanda,BD3082,BD3082,BD30,23.755756,89.765185,145.394
+BD30820047,BGD.003.011.003,upazila,3,Kalukhali,কালুখালী,kalukhali,dhaka/rajbari/kalukhali,BD3082,BD3082,BD30,23.741885,89.475278,169.72
+BD30820073,BGD.003.011.004,upazila,3,Pangsha,পাংশা,pangsha,dhaka/rajbari/pangsha,BD3082,BD3082,BD30,23.788992,89.387776,256.817
+BD30820076,BGD.003.011.005,upazila,3,Rajbari Sadar,রাজবাড়ী সদর,rajbari-sadar,dhaka/rajbari/rajbari-sadar,BD3082,BD3082,BD30,23.717184,89.656064,325.841
+BD30860014,BGD.003.012.001,upazila,3,Bhedarganj,ভেদরগঞ্জ,bhedarganj,dhaka/shariatpur/bhedarganj,BD3086,BD3086,BD30,23.247739,90.513567,278.383
+BD30860025,BGD.003.012.002,upazila,3,Damudya,ডামুড্যা,damudya,dhaka/shariatpur/damudya,BD3086,BD3086,BD30,23.1399,90.422641,98.258
+BD30860036,BGD.003.012.003,upazila,3,Gosairhat,গোসাইরহাট,gosairhat,dhaka/shariatpur/gosairhat,BD3086,BD3086,BD30,23.081678,90.456948,180.603
+BD30860065,BGD.003.012.004,upazila,3,Naria,নড়িয়া,naria,dhaka/shariatpur/naria,BD3086,BD3086,BD30,23.305756,90.427662,230.501
+BD30860069,BGD.003.012.005,upazila,3,Shariatpur Sadar,শরিয়তপুর সদর,shariatpur-sadar,dhaka/shariatpur/shariatpur-sadar,BD3086,BD3086,BD30,23.218842,90.316701,174.026
+BD30860094,BGD.003.012.006,upazila,3,Zajira,জাজিরা,zajira,dhaka/shariatpur/zajira,BD3086,BD3086,BD30,23.365584,90.323687,240.774
+BD30930009,BGD.003.013.001,upazila,3,Basail,বাসাইল,basail,dhaka/tangail/basail,BD3093,BD3093,BD30,24.23384,90.040242,156.646
+BD30930019,BGD.003.013.002,upazila,3,Bhuanpur,ভুয়াপুর,bhuanpur,dhaka/tangail/bhuanpur,BD3093,BD3093,BD30,24.477201,89.815889,228.554
+BD30930023,BGD.003.013.003,upazila,3,Delduar,দেলদুয়ার,delduar,dhaka/tangail/delduar,BD3093,BD3093,BD30,24.147509,89.938957,171.778
+BD30930025,BGD.003.013.004,upazila,3,Dhanbari,ধনবাড়ী,dhanbari,dhaka/tangail/dhanbari,BD3093,BD3093,BD30,24.687534,89.933502,135.894
+BD30930028,BGD.003.013.005,upazila,3,Ghatail,ঘাটাইল,ghatail,dhaka/tangail/ghatail,BD3093,BD3093,BD30,24.4737,90.053046,453.1
+BD30930038,BGD.003.013.006,upazila,3,Gopalpur,গোপালপুর,gopalpur,dhaka/tangail/gopalpur,BD3093,BD3093,BD30,24.572416,89.901816,192.597
+BD30930047,BGD.003.013.007,upazila,3,Kalihati,কালিহাতী,kalihati,dhaka/tangail/kalihati,BD3093,BD3093,BD30,24.359688,89.946736,299.676
+BD30930057,BGD.003.013.008,upazila,3,Madhupur,মধুপুর,madhupur,dhaka/tangail/madhupur,BD3093,BD3093,BD30,24.650129,90.062281,374.516
+BD30930066,BGD.003.013.009,upazila,3,Mirzapur,মির্জাপুর,mirzapur,dhaka/tangail/mirzapur,BD3093,BD3093,BD30,24.118059,90.107201,370.22
+BD30930076,BGD.003.013.010,upazila,3,Nagarpur,নাগরপুর,nagarpur,dhaka/tangail/nagarpur,BD3093,BD3093,BD30,24.050627,89.875471,256.441
+BD30930085,BGD.003.013.011,upazila,3,Sakhipur,সখিপুর,sakhipur,dhaka/tangail/sakhipur,BD3093,BD3093,BD30,24.306262,90.174861,435.051
+BD30930095,BGD.003.013.012,upazila,3,Tangail Sadar,টাঙ্গাইল সদর,tangail-sadar,dhaka/tangail/tangail-sadar,BD3093,BD3093,BD30,24.259623,89.867051,298.188
+BD40010008,BGD.004.001.001,upazila,3,Bagerhat Sadar,বাগেরহাট সদর,bagerhat-sadar,khulna/bagerhat/bagerhat-sadar,BD4001,BD4001,BD40,22.676129,89.762675,315.444
+BD40010014,BGD.004.001.002,upazila,3,Chitalmari,চিতলমারী,chitalmari,khulna/bagerhat/chitalmari,BD4001,BD4001,BD40,22.81114,89.865254,194.335
+BD40010034,BGD.004.001.003,upazila,3,Fakirhat,ফকিরহাট,fakirhat,khulna/bagerhat/fakirhat,BD4001,BD4001,BD40,22.742619,89.666103,159.224
+BD40010038,BGD.004.001.004,upazila,3,Kachua,কচুয়া,kachua,khulna/bagerhat/kachua,BD4001,BD4001,BD40,22.652138,89.873945,125.036
+BD40010056,BGD.004.001.005,upazila,3,Mollahat,মোল্লাহাট,mollahat,khulna/bagerhat/mollahat,BD4001,BD4001,BD40,22.884178,89.772989,180.763
+BD40010058,BGD.004.001.006,upazila,3,Mongla,মোংলা,mongla,khulna/bagerhat/mongla,BD4001,BD4001,BD40,22.116537,89.659665,1211.658
+BD40010060,BGD.004.001.007,upazila,3,Morelganj,মোড়েলগঞ্জ,morelganj,khulna/bagerhat/morelganj,BD4001,BD4001,BD40,22.483321,89.834225,442.746
+BD40010073,BGD.004.001.008,upazila,3,Rampal,রামপাল,rampal,khulna/bagerhat/rampal,BD4001,BD4001,BD40,22.590313,89.651358,277.683
+BD40010077,BGD.004.001.009,upazila,3,Sharankhola,শরণখোলা,sharankhola,khulna/bagerhat/sharankhola,BD4001,BD4001,BD40,22.063085,89.82172,645.791
+BD40180007,BGD.004.002.001,upazila,3,Alamdanga,আলমডাঙ্গা,alamdanga,khulna/chuadanga/alamdanga,BD4018,BD4018,BD40,23.729523,88.908246,366.028
+BD40180023,BGD.004.002.002,upazila,3,Chuadanga Sadar,চুয়াডাঙ্গা সদর,chuadanga-sadar,khulna/chuadanga/chuadanga-sadar,BD4018,BD4018,BD40,23.589457,88.885448,296.388
+BD40180031,BGD.004.002.003,upazila,3,Damurhuda,দামুড়হুদা,damurhuda,khulna/chuadanga/damurhuda,BD4018,BD4018,BD40,23.592016,88.739782,303.794
+BD40180055,BGD.004.002.004,upazila,3,Jibannagar,জীবননগর,jibannagar,khulna/chuadanga/jibannagar,BD4018,BD4018,BD40,23.442976,88.850265,199.337
+BD40410004,BGD.004.003.001,upazila,3,Abhaynagar,অভয়নগর,abhaynagar,khulna/jashore/abhaynagar,BD4041,BD4041,BD40,23.017704,89.419682,245.745
+BD40410009,BGD.004.003.002,upazila,3,Bagharpara,বাঘারপাড়া,bagharpara,khulna/jashore/bagharpara,BD4041,BD4041,BD40,23.24253,89.33539,272.856
+BD40410011,BGD.004.003.003,upazila,3,Chaugachha,চৌগাছা,chaugachha,khulna/jashore/chaugachha,BD4041,BD4041,BD40,23.263253,89.023287,271.224
+BD40410023,BGD.004.003.004,upazila,3,Jhikargachha,ঝিকরগাছা,jhikargachha,khulna/jashore/jhikargachha,BD4041,BD4041,BD40,23.068731,89.054285,307.185
+BD40410038,BGD.004.003.005,upazila,3,Keshabpur,কেশবপুর,keshabpur,khulna/jashore/keshabpur,BD4041,BD4041,BD40,22.880374,89.231526,256.793
+BD40410047,BGD.004.003.006,upazila,3,Jashore Sadar,যশোর সদর,jashore-sadar,khulna/jashore/jashore-sadar,BD4041,BD4041,BD40,23.182478,89.218856,436.654
+BD40410061,BGD.004.003.007,upazila,3,Manirampur,মণিরামপুর,manirampur,khulna/jashore/manirampur,BD4041,BD4041,BD40,23.006456,89.219861,444.842
+BD40410090,BGD.004.003.008,upazila,3,Sharsha,শার্শা,sharsha,khulna/jashore/sharsha,BD4041,BD4041,BD40,23.044792,88.941097,340.956
+BD40440014,BGD.004.004.001,upazila,3,Harinakundu,হরিণাকুন্ডু,harinakundu,khulna/jhenaidah/harinakundu,BD4044,BD4044,BD40,23.643509,89.07687,228.659
+BD40440019,BGD.004.004.002,upazila,3,Jhenaidah Sadar,ঝিনাইদহ সদর,jhenaidah-sadar,khulna/jhenaidah/jhenaidah-sadar,BD4044,BD4044,BD40,23.516387,89.157535,466.927
+BD40440033,BGD.004.004.003,upazila,3,Kaliganj,কালীগঞ্জ,kaliganj,khulna/jhenaidah/kaliganj,BD4044,BD4044,BD40,23.369595,89.152335,309.673
+BD40440042,BGD.004.004.004,upazila,3,Kotchandpur,কোটচাঁদপুর,kotchandpur,khulna/jhenaidah/kotchandpur,BD4044,BD4044,BD40,23.44497,89.001417,164.359
+BD40440071,BGD.004.004.005,upazila,3,Maheshpur,মহেশপুর,maheshpur,khulna/jhenaidah/maheshpur,BD4044,BD4044,BD40,23.320172,88.8597,419.124
+BD40440080,BGD.004.004.006,upazila,3,Shailkupa,শৈলকুপা,shailkupa,khulna/jhenaidah/shailkupa,BD4044,BD4044,BD40,23.663621,89.242619,376.131
+BD40470012,BGD.004.005.001,upazila,3,Batiaghata,বটিয়াঘাটা,batiaghata,khulna/khulna/batiaghata,BD4047,BD4047,BD40,22.71334,89.514915,237.384
+BD40470017,BGD.004.005.002,upazila,3,Dacope,দাকোপ,dacope,khulna/khulna/dacope,BD4047,BD4047,BD40,22.242031,89.526376,825.118
+BD40470030,BGD.004.005.003,upazila,3,Dumuria,ডুমুরিয়া,dumuria,khulna/khulna/dumuria,BD4047,BD4047,BD40,22.805763,89.398027,456.133
+BD40470040,BGD.004.005.004,upazila,3,Dighalia,দিঘলিয়া,dighalia,khulna/khulna/dighalia,BD4047,BD4047,BD40,22.921514,89.553779,86.286
+BD40470053,BGD.004.005.005,upazila,3,Koyra,কয়রা,koyra,khulna/khulna/koyra,BD4047,BD4047,BD40,22.077883,89.395057,1217.889
+BD40470064,BGD.004.005.006,upazila,3,Paikgachha,পাইকগাছা,paikgachha,khulna/khulna/paikgachha,BD4047,BD4047,BD40,22.590067,89.340202,378.329
+BD40470069,BGD.004.005.007,upazila,3,Phultala,ফুলতলা,phultala,khulna/khulna/phultala,BD4047,BD4047,BD40,22.948309,89.454168,76.813
+BD40470075,BGD.004.005.008,upazila,3,Rupsa,রূপসা,rupsa,khulna/khulna/rupsa,BD4047,BD4047,BD40,22.819227,89.636234,119.614
+BD40470094,BGD.004.005.009,upazila,3,Terokhada,তেরখাদা,terokhada,khulna/khulna/terokhada,BD4047,BD4047,BD40,22.913974,89.655123,189.447
+BD40500015,BGD.004.006.001,upazila,3,Bheramara,ভেড়ামারা,bheramara,khulna/kushtia/bheramara,BD4050,BD4050,BD40,24.056281,88.981155,151.156
+BD40500039,BGD.004.006.002,upazila,3,Daulatpur,দৌলতপুর,daulatpur,khulna/kushtia/daulatpur,BD4050,BD4050,BD40,24.03426,88.83554,482.349
+BD40500063,BGD.004.006.003,upazila,3,Khoksa,খোকসা,khoksa,khulna/kushtia/khoksa,BD4050,BD4050,BD40,23.810843,89.300404,106.581
+BD40500071,BGD.004.006.004,upazila,3,Kumarkhali,কুমারখালী,kumarkhali,khulna/kushtia/kumarkhali,BD4050,BD4050,BD40,23.858176,89.210338,267.937
+BD40500079,BGD.004.006.005,upazila,3,Kushtia Sadar,কুষ্টিয়া সদর,kushtia-sadar,khulna/kushtia/kushtia-sadar,BD4050,BD4050,BD40,23.824477,89.089785,319.722
+BD40500094,BGD.004.006.006,upazila,3,Mirpur,মিরপুর,mirpur,khulna/kushtia/mirpur,BD4050,BD4050,BD40,23.897158,88.986172,310.136
+BD40550057,BGD.004.007.001,upazila,3,Magura Sadar,মাগুরা সদর,magura-sadar,khulna/magura/magura-sadar,BD4055,BD4055,BD40,23.451883,89.412427,401.615
+BD40550066,BGD.004.007.002,upazila,3,Mohammadpur,মহম্মদপুর,mohammadpur,khulna/magura/mohammadpur,BD4055,BD4055,BD40,23.400094,89.550691,226.418
+BD40550085,BGD.004.007.003,upazila,3,Shalikha,শালিখা,shalikha,khulna/magura/shalikha,BD4055,BD4055,BD40,23.347692,89.359268,229.21
+BD40550095,BGD.004.007.004,upazila,3,Sreepur,শ্রীপুর,sreepur,khulna/magura/sreepur,BD4055,BD4055,BD40,23.597662,89.424122,185.098
+BD40570047,BGD.004.008.001,upazila,3,Gangni,গাংনী,gangni,khulna/meherpur/gangni,BD4057,BD4057,BD40,23.857424,88.770696,340.81
+BD40570060,BGD.004.008.002,upazila,3,Mujibnagar,মুজিবনগর,mujibnagar,khulna/meherpur/mujibnagar,BD4057,BD4057,BD40,23.668042,88.620669,114.128
+BD40570087,BGD.004.008.003,upazila,3,Meherpur Sadar,মেহেরপুর সদর,meherpur-sadar,khulna/meherpur/meherpur-sadar,BD4057,BD4057,BD40,23.765279,88.661406,264.781
+BD40650028,BGD.004.009.001,upazila,3,Kalia,কালিয়া,kalia,khulna/narail/kalia,BD4065,BD4065,BD40,23.029248,89.641631,300.759
+BD40650052,BGD.004.009.002,upazila,3,Lohagara,লোহাগড়া,lohagara,khulna/narail/lohagara,BD4065,BD4065,BD40,23.204249,89.62418,292.234
+BD40650076,BGD.004.009.003,upazila,3,Narail Sadar,নড়াইল সদর,narail-sadar,khulna/narail/narail-sadar,BD4065,BD4065,BD40,23.154939,89.495096,390.949
+BD40870004,BGD.004.010.001,upazila,3,Ashashuni,আশাশুনি,ashashuni,khulna/satkhira/ashashuni,BD4087,BD4087,BD40,22.519247,89.187432,372.84
+BD40870025,BGD.004.010.002,upazila,3,Debhata,দেবহাটা,debhata,khulna/satkhira/debhata,BD4087,BD4087,BD40,22.596522,89.013463,172.157
+BD40870043,BGD.004.010.003,upazila,3,Kalaroa,কলারোয়া,kalaroa,khulna/satkhira/kalaroa,BD4087,BD4087,BD40,22.88034,89.030191,231.906
+BD40870047,BGD.004.010.004,upazila,3,Kaliganj,কালিগঞ্জ,kaliganj,khulna/satkhira/kaliganj,BD4087,BD4087,BD40,22.447436,89.062381,329.343
+BD40870082,BGD.004.010.005,upazila,3,Satkhira Sadar,সাতক্ষীরা সদর,satkhira-sadar,khulna/satkhira/satkhira-sadar,BD4087,BD4087,BD40,22.72029,89.038269,399.026
+BD40870086,BGD.004.010.006,upazila,3,Shyamnagar,শ্যামনগর,shyamnagar,khulna/satkhira/shyamnagar,BD4087,BD4087,BD40,22.012177,89.180602,1486.21
+BD40870090,BGD.004.010.007,upazila,3,Tala,তালা,tala,khulna/satkhira/tala,BD4087,BD4087,BD40,22.739896,89.210591,338.552
+BD45390007,BGD.005.001.001,upazila,3,Bakshiganj,বকশীগঞ্জ,bakshiganj,mymensingh/jamalpur/bakshiganj,BD4539,BD4539,BD45,25.214432,89.852166,205.538
+BD45390015,BGD.005.001.002,upazila,3,Dewanganj,দেওয়ানগঞ্জ,dewanganj,mymensingh/jamalpur/dewanganj,BD4539,BD4539,BD45,25.267971,89.766309,261.619
+BD45390029,BGD.005.001.003,upazila,3,Islampur,ইসলামপুর,islampur,mymensingh/jamalpur/islampur,BD4539,BD4539,BD45,25.075644,89.763064,342.232
+BD45390036,BGD.005.001.004,upazila,3,Jamalpur Sadar,জামালপুর সদর,jamalpur-sadar,mymensingh/jamalpur/jamalpur-sadar,BD4539,BD4539,BD45,24.842759,90.015241,488.807
+BD45390058,BGD.005.001.005,upazila,3,Madarganj,মাদারগঞ্জ,madarganj,mymensingh/jamalpur/madarganj,BD4539,BD4539,BD45,24.885109,89.741789,223.61
+BD45390061,BGD.005.001.006,upazila,3,Melandaha,মেলান্দহ,melandaha,mymensingh/jamalpur/melandaha,BD4539,BD4539,BD45,24.955993,89.827987,268.671
+BD45390085,BGD.005.001.007,upazila,3,Sarishabari,সরিষাবাড়ী,sarishabari,mymensingh/jamalpur/sarishabari,BD4539,BD4539,BD45,24.721554,89.830614,261.604
+BD45610013,BGD.005.002.001,upazila,3,Bhaluka,ভালুকা,bhaluka,mymensingh/mymensingh/bhaluka,BD4561,BD4561,BD45,24.381617,90.353902,446.549
+BD45610016,BGD.005.002.002,upazila,3,Dhobaura,ধোবাউড়া,dhobaura,mymensingh/mymensingh/dhobaura,BD4561,BD4561,BD45,25.101224,90.52558,257.65
+BD45610020,BGD.005.002.003,upazila,3,Fulbaria,ফুলবাড়ীয়া,fulbaria,mymensingh/mymensingh/fulbaria,BD4561,BD4561,BD45,24.586845,90.256158,396.553
+BD45610022,BGD.005.002.004,upazila,3,Gafargaon,গফরগাঁও,gafargaon,mymensingh/mymensingh/gafargaon,BD4561,BD4561,BD45,24.393656,90.549927,397.466
+BD45610023,BGD.005.002.005,upazila,3,Gouripur,গৌরীপুর,gouripur,mymensingh/mymensingh/gouripur,BD4561,BD4561,BD45,24.756539,90.586149,282.914
+BD45610024,BGD.005.002.006,upazila,3,Haluaghat,হালুয়াঘাট,haluaghat,mymensingh/mymensingh/haluaghat,BD4561,BD4561,BD45,25.084136,90.352083,350.261
+BD45610031,BGD.005.002.007,upazila,3,Ishwarganj,ঈশ্বরগঞ্জ,ishwarganj,mymensingh/mymensingh/ishwarganj,BD4561,BD4561,BD45,24.644754,90.599509,278.181
+BD45610052,BGD.005.002.008,upazila,3,Mymensingh Sadar,ময়মনসিংহ সদর,mymensingh-sadar,mymensingh/mymensingh/mymensingh-sadar,BD4561,BD4561,BD45,24.846137,90.264154,282.342
+BD45610065,BGD.005.002.009,upazila,3,Muktagachha,মুক্তাগাছা,muktagachha,mymensingh/mymensingh/muktagachha,BD4561,BD4561,BD45,24.744266,90.205544,313.556
+BD45610072,BGD.005.002.010,upazila,3,Nandail,নান্দাইল,nandail,mymensingh/mymensingh/nandail,BD4561,BD4561,BD45,24.549474,90.676778,327.164
+BD45610081,BGD.005.002.011,upazila,3,Fulpur,ফুলপুর,fulpur,mymensingh/mymensingh/fulpur,BD4561,BD4561,BD45,24.952939,90.352944,284.831
+BD45610088,BGD.005.002.012,upazila,3,Tarakanda,তারাকান্দা,tarakanda,mymensingh/mymensingh/tarakanda,BD4561,BD4561,BD45,24.864131,90.463397,281.001
+BD45610094,BGD.005.002.013,upazila,3,Trishal,ত্রিশাল,trishal,mymensingh/mymensingh/trishal,BD4561,BD4561,BD45,24.563704,90.410441,336.138
+BD45720004,BGD.005.003.001,upazila,3,Atpara,আটপাড়া,atpara,mymensingh/netrakona/atpara,BD4572,BD4572,BD45,24.793959,90.877069,193.756
+BD45720009,BGD.005.003.002,upazila,3,Barhatta,বারহাট্টা,barhatta,mymensingh/netrakona/barhatta,BD4572,BD4572,BD45,24.922341,90.885064,221.172
+BD45720018,BGD.005.003.003,upazila,3,Durgapur,দুর্গাপুর,durgapur,mymensingh/netrakona/durgapur,BD4572,BD4572,BD45,25.08907,90.683343,278.195
+BD45720038,BGD.005.003.004,upazila,3,Khaliajuri,খালিয়াজুরী,khaliajuri,mymensingh/netrakona/khaliajuri,BD4572,BD4572,BD45,24.704978,91.121817,292.722
+BD45720040,BGD.005.003.005,upazila,3,Kalmakanda,কলমাকান্দা,kalmakanda,mymensingh/netrakona/kalmakanda,BD4572,BD4572,BD45,25.07759,90.857612,382.016
+BD45720047,BGD.005.003.006,upazila,3,Kendua,কেন্দুয়া,kendua,mymensingh/netrakona/kendua,BD4572,BD4572,BD45,24.678043,90.802169,311.199
+BD45720056,BGD.005.003.007,upazila,3,Madan,মদন,madan,mymensingh/netrakona/madan,BD4572,BD4572,BD45,24.678291,90.966987,226.324
+BD45720063,BGD.005.003.008,upazila,3,Mohanganj,মোহনগঞ্জ,mohanganj,mymensingh/netrakona/mohanganj,BD4572,BD4572,BD45,24.827911,91.023361,242.282
+BD45720074,BGD.005.003.009,upazila,3,Netrakona Sadar,নেত্রকোণা সদর,netrakona-sadar,mymensingh/netrakona/netrakona-sadar,BD4572,BD4572,BD45,24.887187,90.738112,334.597
+BD45720083,BGD.005.003.010,upazila,3,Purbadhala,পূর্বধলা,purbadhala,mymensingh/netrakona/purbadhala,BD4572,BD4572,BD45,24.93402,90.602942,317.129
+BD45890037,BGD.005.004.001,upazila,3,Jhenaigati,ঝিনাইগাতী,jhenaigati,mymensingh/sherpur/jhenaigati,BD4589,BD4589,BD45,25.182411,90.054143,202.788
+BD45890067,BGD.005.004.002,upazila,3,Nakla,নকলা,nakla,mymensingh/sherpur/nakla,BD4589,BD4589,BD45,24.957981,90.184785,171.184
+BD45890070,BGD.005.004.003,upazila,3,Nalitabari,নালিতাবাড়ী,nalitabari,mymensingh/sherpur/nalitabari,BD4589,BD4589,BD45,25.117299,90.1844,332.861
+BD45890088,BGD.005.004.004,upazila,3,Sherpur Sadar,শেরপুর সদর,sherpur-sadar,mymensingh/sherpur/sherpur-sadar,BD4589,BD4589,BD45,24.99084,90.021635,351.467
+BD45890090,BGD.005.004.005,upazila,3,Sreebardi,শ্রীবরদী,sreebardi,mymensingh/sherpur/sreebardi,BD4589,BD4589,BD45,25.164849,89.957134,267.774
+BD50100006,BGD.006.001.001,upazila,3,Adamdighi,আদমদিঘি,adamdighi,rajshahi/bogura/adamdighi,BD5010,BD5010,BD50,24.80009,89.059681,170.619
+BD50100020,BGD.006.001.002,upazila,3,Bogura Sadar,বগুড়া সদর,bogura-sadar,rajshahi/bogura/bogura-sadar,BD5010,BD5010,BD50,24.895399,89.356055,178.087
+BD50100027,BGD.006.001.003,upazila,3,Dhunat,ধুনট,dhunat,rajshahi/bogura/dhunat,BD5010,BD5010,BD50,24.682603,89.550157,251.894
+BD50100033,BGD.006.001.004,upazila,3,Dupchachia,দুপচাচিঁয়া,dupchachia,rajshahi/bogura/dupchachia,BD5010,BD5010,BD50,24.882366,89.13984,165.481
+BD50100040,BGD.006.001.005,upazila,3,Gabtali,গাবতলী,gabtali,rajshahi/bogura/gabtali,BD5010,BD5010,BD50,24.887241,89.46483,244.011
+BD50100054,BGD.006.001.006,upazila,3,Kahaloo,কাহালু,kahaloo,rajshahi/bogura/kahaloo,BD5010,BD5010,BD50,24.832509,89.251424,237.793
+BD50100067,BGD.006.001.007,upazila,3,Nandigram,নন্দিগ্রাম,nandigram,rajshahi/bogura/nandigram,BD5010,BD5010,BD50,24.681185,89.227157,271.977
+BD50100081,BGD.006.001.008,upazila,3,Sariakandi,সারিয়াকান্দি,sariakandi,rajshahi/bogura/sariakandi,BD5010,BD5010,BD50,24.878908,89.616563,416.294
+BD50100085,BGD.006.001.009,upazila,3,Shajahanpur,শাজাহানপুর,shajahanpur,rajshahi/bogura/shajahanpur,BD5010,BD5010,BD50,24.760217,89.37556,221.309
+BD50100088,BGD.006.001.010,upazila,3,Sherpur,শেরপুর,sherpur,rajshahi/bogura/sherpur,BD5010,BD5010,BD50,24.628676,89.422571,297.002
+BD50100094,BGD.006.001.011,upazila,3,Shibganj,শিবগঞ্জ,shibganj,rajshahi/bogura/shibganj,BD5010,BD5010,BD50,25.016835,89.306493,315.678
+BD50100095,BGD.006.001.012,upazila,3,Sonatala,সোনাতলা,sonatala,rajshahi/bogura/sonatala,BD5010,BD5010,BD50,24.997365,89.51418,159.982
+BD50380013,BGD.006.002.001,upazila,3,Akkelpur,আক্কেলপুর,akkelpur,rajshahi/joypurhat/akkelpur,BD5038,BD5038,BD50,24.933485,89.042027,140.471
+BD50380047,BGD.006.002.002,upazila,3,Joypurhat Sadar,জয়পুরহাট সদর,joypurhat-sadar,rajshahi/joypurhat/joypurhat-sadar,BD5038,BD5038,BD50,25.107655,89.021454,236.256
+BD50380058,BGD.006.002.003,upazila,3,Kalai,কালাই,kalai,rajshahi/joypurhat/kalai,BD5038,BD5038,BD50,25.078081,89.19884,166.06
+BD50380061,BGD.006.002.004,upazila,3,Khetlal,ক্ষেতলাল,khetlal,rajshahi/joypurhat/khetlal,BD5038,BD5038,BD50,25.02339,89.117669,143.329
+BD50380074,BGD.006.002.005,upazila,3,Panchbibi,পাঁচবিবি,panchbibi,rajshahi/joypurhat/panchbibi,BD5038,BD5038,BD50,25.204984,89.071865,280.24
+BD50640003,BGD.006.003.001,upazila,3,Atrai,আত্রাই,atrai,rajshahi/naogaon/atrai,BD5064,BD5064,BD50,24.624783,88.989075,262.319
+BD50640006,BGD.006.003.002,upazila,3,Badalgachhi,বদলগাছী,badalgachhi,rajshahi/naogaon/badalgachhi,BD5064,BD5064,BD50,24.967452,88.942538,212.192
+BD50640028,BGD.006.003.003,upazila,3,Dhamoirhat,ধামইরহাট,dhamoirhat,rajshahi/naogaon/dhamoirhat,BD5064,BD5064,BD50,25.130513,88.824158,300.173
+BD50640047,BGD.006.003.004,upazila,3,Manda,মান্দা,manda,rajshahi/naogaon/manda,BD5064,BD5064,BD50,24.746305,88.711987,413.739
+BD50640050,BGD.006.003.005,upazila,3,Mahadebpur,মহাদেবপুর,mahadebpur,rajshahi/naogaon/mahadebpur,BD5064,BD5064,BD50,24.921842,88.76366,391.935
+BD50640060,BGD.006.003.006,upazila,3,Naogaon Sadar,নওগাঁ সদর,naogaon-sadar,rajshahi/naogaon/naogaon-sadar,BD5064,BD5064,BD50,24.812014,88.898034,277.249
+BD50640069,BGD.006.003.007,upazila,3,Niamatpur,নিয়ামতপুর,niamatpur,rajshahi/naogaon/niamatpur,BD5064,BD5064,BD50,24.830455,88.55021,450.497
+BD50640075,BGD.006.003.008,upazila,3,Patnitala,পত্নিতলা,patnitala,rajshahi/naogaon/patnitala,BD5064,BD5064,BD50,25.077533,88.714593,379.527
+BD50640079,BGD.006.003.009,upazila,3,Porsha,পোরশা,porsha,rajshahi/naogaon/porsha,BD5064,BD5064,BD50,24.994976,88.517366,258.659
+BD50640085,BGD.006.003.010,upazila,3,Raninagar,রাণীনগর,raninagar,rajshahi/naogaon/raninagar,BD5064,BD5064,BD50,24.711726,89.020149,246.571
+BD50640086,BGD.006.003.011,upazila,3,Sapahar,সাপাহার,sapahar,rajshahi/naogaon/sapahar,BD5064,BD5064,BD50,25.119359,88.530716,244.087
+BD50690009,BGD.006.004.001,upazila,3,Bagatipara,বাগাতিপাড়া,bagatipara,rajshahi/natore/bagatipara,BD5069,BD5069,BD50,24.31325,88.947902,139.26
+BD50690015,BGD.006.004.002,upazila,3,Baraigram,বড়াইগ্রাম,baraigram,rajshahi/natore/baraigram,BD5069,BD5069,BD50,24.273237,89.149973,307.655
+BD50690041,BGD.006.004.003,upazila,3,Gurudaspur,গুরুদাসপুর,gurudaspur,rajshahi/natore/gurudaspur,BD5069,BD5069,BD50,24.373727,89.205388,200.583
+BD50690044,BGD.006.004.004,upazila,3,Lalpur,লালপুর,lalpur,rajshahi/natore/lalpur,BD5069,BD5069,BD50,24.199787,88.985719,323.176
+BD50690055,BGD.006.004.005,upazila,3,Naldanga,নলডাঙ্গা,naldanga,rajshahi/natore/naldanga,BD5069,BD5069,BD50,24.506002,88.975608,175.573
+BD50690063,BGD.006.004.006,upazila,3,Natore Sadar,নাটোর সদর,natore-sadar,rajshahi/natore/natore-sadar,BD5069,BD5069,BD50,24.397098,88.989964,229.362
+BD50690091,BGD.006.004.007,upazila,3,Singra,সিংড়া,singra,rajshahi/natore/singra,BD5069,BD5069,BD50,24.524408,89.184307,529.373
+BD50700018,BGD.006.005.001,upazila,3,Bholahat,ভোলাহাট,bholahat,rajshahi/chapainababganj/bholahat,BD5070,BD5070,BD50,24.897217,88.209493,124.106
+BD50700037,BGD.006.005.002,upazila,3,Gomastapur,গোমস্তাপুর,gomastapur,rajshahi/chapainababganj/gomastapur,BD5070,BD5070,BD50,24.858573,88.355447,318.897
+BD50700056,BGD.006.005.003,upazila,3,Nachole,নাচোল,nachole,rajshahi/chapainababganj/nachole,BD5070,BD5070,BD50,24.727063,88.396318,283.261
+BD50700066,BGD.006.005.004,upazila,3,Chapainawabganj Sadar,চাঁপাইনবাবগঞ্জ সদর,chapainawabganj-sadar,rajshahi/chapainababganj/chapainawabganj-sadar,BD5070,BD5070,BD50,24.565342,88.258065,439.092
+BD50700088,BGD.006.005.005,upazila,3,Shibganj,শিবগঞ্জ,shibganj,rajshahi/chapainababganj/shibganj,BD5070,BD5070,BD50,24.705016,88.154879,525.235
+BD50760005,BGD.006.006.001,upazila,3,Atgharia,আটঘরিয়া,atgharia,rajshahi/pabna/atgharia,BD5076,BD5076,BD50,24.107416,89.282746,181.939
+BD50760016,BGD.006.006.002,upazila,3,Bera,বেড়া,bera,rajshahi/pabna/bera,BD5076,BD5076,BD50,23.942519,89.657185,266.893
+BD50760019,BGD.006.006.003,upazila,3,Bhangura,ভাঙ্গুড়া,bhangura,rajshahi/pabna/bhangura,BD5076,BD5076,BD50,24.238927,89.396387,134.753
+BD50760022,BGD.006.006.004,upazila,3,Chatmohar,চাটমোহর,chatmohar,rajshahi/pabna/chatmohar,BD5076,BD5076,BD50,24.224102,89.303219,305.419
+BD50760033,BGD.006.006.005,upazila,3,Faridpur,ফরিদপুর,faridpur,rajshahi/pabna/faridpur,BD5076,BD5076,BD50,24.15813,89.449478,139.773
+BD50760039,BGD.006.006.006,upazila,3,Ishwardi,ঈশ্বরদী,ishwardi,rajshahi/pabna/ishwardi,BD5076,BD5076,BD50,24.080171,89.094338,269.199
+BD50760055,BGD.006.006.007,upazila,3,Pabna Sadar,পাবনা সদর,pabna-sadar,rajshahi/pabna/pabna-sadar,BD5076,BD5076,BD50,23.994894,89.281122,429.992
+BD50760072,BGD.006.006.008,upazila,3,Santhia,সাঁথিয়া,santhia,rajshahi/pabna/santhia,BD5076,BD5076,BD50,24.043428,89.5159,330.749
+BD50760083,BGD.006.006.009,upazila,3,Sujanagar,সুজানগর,sujanagar,rajshahi/pabna/sujanagar,BD5076,BD5076,BD50,23.89783,89.514014,333.11
+BD50810010,BGD.006.007.001,upazila,3,Bagha,বাঘা,bagha,rajshahi/rajshahi/bagha,BD5081,BD5081,BD50,24.205945,88.833999,185.705
+BD50810012,BGD.006.007.002,upazila,3,Bagmara,বাগমারা,bagmara,rajshahi/rajshahi/bagmara,BD5081,BD5081,BD50,24.593641,88.809231,366.151
+BD50810025,BGD.006.007.003,upazila,3,Charghat,চারঘাট,charghat,rajshahi/rajshahi/charghat,BD5081,BD5081,BD50,24.301192,88.775107,174.091
+BD50810031,BGD.006.007.004,upazila,3,Durgapur,দুর্গাপুর,durgapur,rajshahi/rajshahi/durgapur,BD5081,BD5081,BD50,24.468277,88.760895,199.521
+BD50810034,BGD.006.007.005,upazila,3,Godagari,গোদাগাড়ী,godagari,rajshahi/rajshahi/godagari,BD5081,BD5081,BD50,24.483149,88.414924,490.175
+BD50810053,BGD.006.007.006,upazila,3,Mohanpur,মোহনপুর,mohanpur,rajshahi/rajshahi/mohanpur,BD5081,BD5081,BD50,24.554751,88.640786,161.875
+BD50810072,BGD.006.007.007,upazila,3,Paba,পবা,paba,rajshahi/rajshahi/paba,BD5081,BD5081,BD50,24.338134,88.590744,304.946
+BD50810082,BGD.006.007.008,upazila,3,Puthia,পুঠিয়া,puthia,rajshahi/rajshahi/puthia,BD5081,BD5081,BD50,24.411487,88.827357,196.071
+BD50810094,BGD.006.007.009,upazila,3,Tanore,তানোর,tanore,rajshahi/rajshahi/tanore,BD5081,BD5081,BD50,24.619859,88.530907,297.153
+BD50880011,BGD.006.008.001,upazila,3,Belkuchi,বেলকুচি,belkuchi,rajshahi/sirajganj/belkuchi,BD5088,BD5088,BD50,24.29793,89.701479,164.495
+BD50880027,BGD.006.008.002,upazila,3,Chouhali,চৌহালি,chouhali,rajshahi/sirajganj/chouhali,BD5088,BD5088,BD50,24.139446,89.757439,253.432
+BD50880044,BGD.006.008.003,upazila,3,Kamarkhanda,কামারখন্দ,kamarkhanda,rajshahi/sirajganj/kamarkhanda,BD5088,BD5088,BD50,24.377508,89.64226,92.066
+BD50880050,BGD.006.008.004,upazila,3,Kazipur,কাজীপুর,kazipur,rajshahi/sirajganj/kazipur,BD5088,BD5088,BD50,24.67159,89.688907,372.407
+BD50880061,BGD.006.008.005,upazila,3,Rayganj,রায়গঞ্জ,rayganj,rajshahi/sirajganj/rayganj,BD5088,BD5088,BD50,24.492211,89.515264,264.977
+BD50880067,BGD.006.008.006,upazila,3,Shahjadpur,শাহজাদপুর,shahjadpur,rajshahi/sirajganj/shahjadpur,BD5088,BD5088,BD50,24.162972,89.630721,324.622
+BD50880078,BGD.006.008.007,upazila,3,Sirajganj Sadar,সিরাজগঞ্জ সদর,sirajganj-sadar,rajshahi/sirajganj/sirajganj-sadar,BD5088,BD5088,BD50,24.49427,89.68961,325.491
+BD50880089,BGD.006.008.008,upazila,3,Tarash,তাড়াশ,tarash,rajshahi/sirajganj/tarash,BD5088,BD5088,BD50,24.445375,89.357803,300.103
+BD50880094,BGD.006.008.009,upazila,3,Ullapara,উল্লাপাড়া,ullapara,rajshahi/sirajganj/ullapara,BD5088,BD5088,BD50,24.327849,89.518233,414.278
+BD55270010,BGD.007.001.001,upazila,3,Birampur,বিরামপুর,birampur,rangpur/dinajpur/birampur,BD5527,BD5527,BD55,25.379938,88.963402,214.716
+BD55270012,BGD.007.001.002,upazila,3,Birganj,বীরগঞ্জ,birganj,rangpur/dinajpur/birganj,BD5527,BD5527,BD55,25.929422,88.625782,414.683
+BD55270017,BGD.007.001.003,upazila,3,Birol,বিরল,birol,rangpur/dinajpur/birol,BD5527,BD5527,BD55,25.646891,88.547226,350.307
+BD55270021,BGD.007.001.004,upazila,3,Bochaganj,বোচাগঞ্জ,bochaganj,rangpur/dinajpur/bochaganj,BD5527,BD5527,BD55,25.786215,88.453324,223.21
+BD55270030,BGD.007.001.005,upazila,3,Chirirbandar,চিরিরবন্দর,chirirbandar,rangpur/dinajpur/chirirbandar,BD5527,BD5527,BD55,25.666732,88.783257,315.422
+BD55270038,BGD.007.001.006,upazila,3,Fulbari,ফুলবাড়ী,fulbari,rangpur/dinajpur/fulbari,BD5527,BD5527,BD55,25.471379,88.900737,232.954
+BD55270043,BGD.007.001.007,upazila,3,Ghoraghat,ঘোড়াঘাট,ghoraghat,rangpur/dinajpur/ghoraghat,BD5527,BD5527,BD55,25.287333,89.214751,152.579
+BD55270047,BGD.007.001.008,upazila,3,Hakimpur,হাকিমপুর,hakimpur,rangpur/dinajpur/hakimpur,BD5527,BD5527,BD55,25.292767,89.061204,101.005
+BD55270056,BGD.007.001.009,upazila,3,Kaharole,কাহারোল,kaharole,rangpur/dinajpur/kaharole,BD5527,BD5527,BD55,25.802457,88.5985,205.759
+BD55270060,BGD.007.001.010,upazila,3,Khansama,খানসামা,khansama,rangpur/dinajpur/khansama,BD5527,BD5527,BD55,25.871701,88.7646,179.878
+BD55270064,BGD.007.001.011,upazila,3,Dinajpur Sadar,দিনাজপুর সদর,dinajpur-sadar,rangpur/dinajpur/dinajpur-sadar,BD5527,BD5527,BD55,25.608209,88.675718,354.777
+BD55270069,BGD.007.001.012,upazila,3,Nababganj,নবাবগঞ্জ,nababganj,rangpur/dinajpur/nababganj,BD5527,BD5527,BD55,25.42089,89.090557,316.714
+BD55270077,BGD.007.001.013,upazila,3,Parbatipur,পার্বতীপুর,parbatipur,rangpur/dinajpur/parbatipur,BD5527,BD5527,BD55,25.619768,88.922969,396.513
+BD55320021,BGD.007.002.001,upazila,3,Fulchhari,ফুলছড়ি,fulchhari,rangpur/gaibandha/fulchhari,BD5532,BD5532,BD55,25.253785,89.653259,310.668
+BD55320024,BGD.007.002.002,upazila,3,Gaibandha Sadar,গাইবান্ধা সদর,gaibandha-sadar,rangpur/gaibandha/gaibandha-sadar,BD5532,BD5532,BD55,25.350016,89.565615,324.317
+BD55320030,BGD.007.002.003,upazila,3,Gobindaganj,গোবিন্দগঞ্জ,gobindaganj,rangpur/gaibandha/gobindaganj,BD5532,BD5532,BD55,25.157732,89.369727,461.646
+BD55320067,BGD.007.002.004,upazila,3,Palashbari,পলাশবাড়ী,palashbari,rangpur/gaibandha/palashbari,BD5532,BD5532,BD55,25.265065,89.391751,185.528
+BD55320082,BGD.007.002.005,upazila,3,Sadullapur,সাদুল্লাপুর,sadullapur,rangpur/gaibandha/sadullapur,BD5532,BD5532,BD55,25.394855,89.42569,228.6
+BD55320088,BGD.007.002.006,upazila,3,Saghata,সাঘাটা,saghata,rangpur/gaibandha/saghata,BD5532,BD5532,BD55,25.125192,89.563451,233.357
+BD55320091,BGD.007.002.007,upazila,3,Sundarganj,সুন্দরগঞ্জ,sundarganj,rangpur/gaibandha/sundarganj,BD5532,BD5532,BD55,25.510163,89.561826,406.383
+BD55490006,BGD.007.003.001,upazila,3,Bhurungamari,ভুরুঙ্গামারী,bhurungamari,rangpur/kurigram/bhurungamari,BD5549,BD5549,BD55,26.115526,89.693409,230.117
+BD55490008,BGD.007.003.002,upazila,3,Rajibpur,চর রাজিবপুর,rajibpur,rangpur/kurigram/rajibpur,BD5549,BD5549,BD55,25.444292,89.764208,113.652
+BD55490009,BGD.007.003.003,upazila,3,Chilmari,চিলমারী,chilmari,rangpur/kurigram/chilmari,BD5549,BD5549,BD55,25.563938,89.71821,243.617
+BD55490018,BGD.007.003.004,upazila,3,Phulbari,ফুলবাড়ী,phulbari,rangpur/kurigram/phulbari,BD5549,BD5549,BD55,25.94769,89.571724,162.064
+BD55490052,BGD.007.003.005,upazila,3,Kurigram Sadar,কুড়িগ্রাম সদর,kurigram-sadar,rangpur/kurigram/kurigram-sadar,BD5549,BD5549,BD55,25.827258,89.691464,274.021
+BD55490061,BGD.007.003.006,upazila,3,Nageshwari,নাগেশ্বরী,nageshwari,rangpur/kurigram/nageshwari,BD5549,BD5549,BD55,25.959922,89.739544,415.591
+BD55490077,BGD.007.003.007,upazila,3,Rajarhat,রাজারহাট,rajarhat,rangpur/kurigram/rajarhat,BD5549,BD5549,BD55,25.787414,89.541597,163.288
+BD55490079,BGD.007.003.008,upazila,3,Roumari,রৌমারী,roumari,rangpur/kurigram/roumari,BD5549,BD5549,BD55,25.593067,89.828081,200.018
+BD55490094,BGD.007.003.009,upazila,3,Ulipur,উলিপুর,ulipur,rangpur/kurigram/ulipur,BD5549,BD5549,BD55,25.689708,89.668734,464.895
+BD55520002,BGD.007.004.001,upazila,3,Aditmari,আদিতমারী,aditmari,rangpur/lalmonirhat/aditmari,BD5552,BD5552,BD55,25.942959,89.368193,189.355
+BD55520033,BGD.007.004.002,upazila,3,Hatibandha,হাতীবান্ধা,hatibandha,rangpur/lalmonirhat/hatibandha,BD5552,BD5552,BD55,26.120267,89.143628,287.395
+BD55520039,BGD.007.004.003,upazila,3,Kaliganj,কালীগঞ্জ,kaliganj,rangpur/lalmonirhat/kaliganj,BD5552,BD5552,BD55,25.985613,89.241706,237.289
+BD55520055,BGD.007.004.004,upazila,3,Lalmonirhat Sadar,লালমনিরহাট সদর,lalmonirhat-sadar,rangpur/lalmonirhat/lalmonirhat-sadar,BD5552,BD5552,BD55,25.878702,89.453362,262.8
+BD55520070,BGD.007.004.005,upazila,3,Patgram,পাটগ্রাম,patgram,rangpur/lalmonirhat/patgram,BD5552,BD5552,BD55,26.343425,89.01952,260.003
+BD55730012,BGD.007.005.001,upazila,3,Dimla,ডিমলা,dimla,rangpur/nilphamari/dimla,BD5573,BD5573,BD55,26.17311,88.973856,333.468
+BD55730015,BGD.007.005.002,upazila,3,Domar,ডোমার,domar,rangpur/nilphamari/domar,BD5573,BD5573,BD55,26.159586,88.825431,251.096
+BD55730036,BGD.007.005.003,upazila,3,Jaldhaka,জলঢাকা,jaldhaka,rangpur/nilphamari/jaldhaka,BD5573,BD5573,BD55,26.031192,88.993622,308.072
+BD55730045,BGD.007.005.004,upazila,3,Kishoreganj,কিশোরগঞ্জ,kishoreganj,rangpur/nilphamari/kishoreganj,BD5573,BD5573,BD55,25.897999,89.033141,208.184
+BD55730064,BGD.007.005.005,upazila,3,Nilphamari Sadar,নীলফামারী সদর,nilphamari-sadar,rangpur/nilphamari/nilphamari-sadar,BD5573,BD5573,BD55,25.942046,88.854741,373.82
+BD55730085,BGD.007.005.006,upazila,3,Saidpur,সৈয়দপুর,saidpur,rangpur/nilphamari/saidpur,BD5573,BD5573,BD55,25.803671,88.920505,121.704
+BD55770004,BGD.007.006.001,upazila,3,Atowari,আটোয়ারী,atowari,rangpur/panchagarh/atowari,BD5577,BD5577,BD55,26.250817,88.424599,207.075
+BD55770025,BGD.007.006.002,upazila,3,Boda,বোদা,boda,rangpur/panchagarh/boda,BD5577,BD5577,BD55,26.235026,88.618819,330.791
+BD55770034,BGD.007.006.003,upazila,3,Debiganj,দেবীগঞ্জ,debiganj,rangpur/panchagarh/debiganj,BD5577,BD5577,BD55,26.126952,88.717373,303.702
+BD55770073,BGD.007.006.004,upazila,3,Panchagarh Sadar,পঞ্চগড় সদর,panchagarh-sadar,rangpur/panchagarh/panchagarh-sadar,BD5577,BD5577,BD55,26.36478,88.591095,334.668
+BD55770090,BGD.007.006.005,upazila,3,Tentulia,তেতুলিয়া,tentulia,rangpur/panchagarh/tentulia,BD5577,BD5577,BD55,26.512511,88.430577,188.778
+BD55850003,BGD.007.007.001,upazila,3,Badarganj,বদরগঞ্জ,badarganj,rangpur/rangpur/badarganj,BD5585,BD5585,BD55,25.667769,89.054924,301.294
+BD55850027,BGD.007.007.002,upazila,3,Gangachara,গংগাচড়া,gangachara,rangpur/rangpur/gangachara,BD5585,BD5585,BD55,25.880151,89.20096,245.045
+BD55850042,BGD.007.007.003,upazila,3,Kaunia,কাউনিয়া,kaunia,rangpur/rangpur/kaunia,BD5585,BD5585,BD55,25.766381,89.393716,148.013
+BD55850049,BGD.007.007.004,upazila,3,Rangpur Sadar,রংপুর সদর,rangpur-sadar,rangpur/rangpur/rangpur-sadar,BD5585,BD5585,BD55,25.75122,89.150608,137.913
+BD55850058,BGD.007.007.005,upazila,3,Mithapukur,মিঠাপুকুর,mithapukur,rangpur/rangpur/mithapukur,BD5585,BD5585,BD55,25.57212,89.260919,518.095
+BD55850073,BGD.007.007.006,upazila,3,Pirgachha,পীরগাছা,pirgachha,rangpur/rangpur/pirgachha,BD5585,BD5585,BD55,25.665022,89.422271,264.305
+BD55850076,BGD.007.007.007,upazila,3,Pirganj,পীরগঞ্জ,pirganj,rangpur/rangpur/pirganj,BD5585,BD5585,BD55,25.425799,89.274702,411.974
+BD55850092,BGD.007.007.008,upazila,3,Taraganj,তারাগঞ্জ,taraganj,rangpur/rangpur/taraganj,BD5585,BD5585,BD55,25.783366,89.033312,129.169
+BD55940008,BGD.007.008.001,upazila,3,Baliadangi,বালিয়াডাঙ্গী,baliadangi,rangpur/thakurgaon/baliadangi,BD5594,BD5594,BD55,26.108197,88.263477,279.945
+BD55940051,BGD.007.008.002,upazila,3,Haripur,হরিপুর,haripur,rangpur/thakurgaon/haripur,BD5594,BD5594,BD55,25.878819,88.154522,200.299
+BD55940082,BGD.007.008.003,upazila,3,Pirganj,পীরগঞ্জ,pirganj,rangpur/thakurgaon/pirganj,BD5594,BD5594,BD55,25.842453,88.367902,353.048
+BD55940086,BGD.007.008.004,upazila,3,Ranishankail,রাণীশংকৈল,ranishankail,rangpur/thakurgaon/ranishankail,BD5594,BD5594,BD55,25.940768,88.245873,291.198
+BD55940094,BGD.007.008.005,upazila,3,Thakurgaon Sadar,ঠাকুরগাঁও সদর,thakurgaon-sadar,rangpur/thakurgaon/thakurgaon-sadar,BD5594,BD5594,BD55,26.071732,88.463754,680.56
+BD60360002,BGD.008.001.001,upazila,3,Ajmiriganj,আজমিরীগঞ্জ,ajmiriganj,sylhet/habiganj/ajmiriganj,BD6036,BD6036,BD60,24.553511,91.281394,179.592
+BD60360005,BGD.008.001.002,upazila,3,Bahubal,বাহুবল,bahubal,sylhet/habiganj/bahubal,BD6036,BD6036,BD60,24.361388,91.54464,263.776
+BD60360011,BGD.008.001.003,upazila,3,Baniachong,বানিয়াচং,baniachong,sylhet/habiganj/baniachong,BD6036,BD6036,BD60,24.49883,91.366856,514.111
+BD60360026,BGD.008.001.004,upazila,3,Chunarughat,চুনারুঘাট,chunarughat,sylhet/habiganj/chunarughat,BD6036,BD6036,BD60,24.180004,91.515822,498.92
+BD60360044,BGD.008.001.005,upazila,3,Habiganj Sadar,হবিগঞ্জ সদর,habiganj-sadar,sylhet/habiganj/habiganj-sadar,BD6036,BD6036,BD60,24.350931,91.41578,188.601
+BD60360068,BGD.008.001.006,upazila,3,Lakhai,লাখাই,lakhai,sylhet/habiganj/lakhai,BD6036,BD6036,BD60,24.298515,91.260892,191.165
+BD60360071,BGD.008.001.007,upazila,3,Madhabpur,মাধবপুর,madhabpur,sylhet/habiganj/madhabpur,BD6036,BD6036,BD60,24.120358,91.337394,279.663
+BD60360077,BGD.008.001.008,upazila,3,Nabiganj,নবীগঞ্জ,nabiganj,sylhet/habiganj/nabiganj,BD6036,BD6036,BD60,24.570719,91.548185,441.485
+BD60360087,BGD.008.001.009,upazila,3,Shayestaganj,শায়েস্তাগঞ্জ,shayestaganj,sylhet/habiganj/shayestaganj,BD6036,BD6036,BD60,24.274977,91.406819,47.458
+BD60580014,BGD.008.002.001,upazila,3,Baralekha,বড়লেখা,baralekha,sylhet/moulvibazar/baralekha,BD6058,BD6058,BD60,24.708546,92.176352,384.616
+BD60580035,BGD.008.002.002,upazila,3,Juri,জুড়ী,juri,sylhet/moulvibazar/juri,BD6058,BD6058,BD60,24.553922,92.145176,242.426
+BD60580056,BGD.008.002.003,upazila,3,Kamalganj,কমলগঞ্জ,kamalganj,sylhet/moulvibazar/kamalganj,BD6058,BD6058,BD60,24.316852,91.860152,422.997
+BD60580065,BGD.008.002.004,upazila,3,Kulaura,কুলাউড়া,kulaura,sylhet/moulvibazar/kulaura,BD6058,BD6058,BD60,24.489965,92.015113,504.798
+BD60580074,BGD.008.002.005,upazila,3,Moulvibazar Sadar,মৌলভীবাজার সদর,moulvibazar-sadar,sylhet/moulvibazar/moulvibazar-sadar,BD6058,BD6058,BD60,24.499397,91.713168,345.296
+BD60580080,BGD.008.002.006,upazila,3,Rajnagar,রাজনগর,rajnagar,sylhet/moulvibazar/rajnagar,BD6058,BD6058,BD60,24.565227,91.863523,347.254
+BD60580083,BGD.008.002.007,upazila,3,Sreemangal,শ্রীমঙ্গল,sreemangal,sylhet/moulvibazar/sreemangal,BD6058,BD6058,BD60,24.302205,91.699017,432.103
+BD60900018,BGD.008.003.001,upazila,3,Bishwambharpur,বিশ্বম্ভরপুর,bishwambharpur,sylhet/sunamganj/bishwambharpur,BD6090,BD6090,BD60,25.108884,91.315238,190.302
+BD60900023,BGD.008.003.002,upazila,3,Chhatak,ছাতক,chhatak,sylhet/sunamganj/chhatak,BD6090,BD6090,BD60,24.948922,91.614542,438.891
+BD60900029,BGD.008.003.003,upazila,3,Derai,দিরাই,derai,sylhet/sunamganj/derai,BD6090,BD6090,BD60,24.787423,91.336081,399.074
+BD60900032,BGD.008.003.004,upazila,3,Dharmapasha,ধর্মপাশা,dharmapasha,sylhet/sunamganj/dharmapasha,BD6090,BD6090,BD60,24.944252,91.0638,273.975
+BD60900033,BGD.008.003.005,upazila,3,Dowarabazar,দোয়ারাবাজার,dowarabazar,sylhet/sunamganj/dowarabazar,BD6090,BD6090,BD60,25.071647,91.561195,275.106
+BD60900047,BGD.008.003.006,upazila,3,Jagannathpur,জগন্নাথপুর,jagannathpur,sylhet/sunamganj/jagannathpur,BD6090,BD6090,BD60,24.750168,91.556723,368.62
+BD60900050,BGD.008.003.007,upazila,3,Jamalganj,জামালগঞ্জ,jamalganj,sylhet/sunamganj/jamalganj,BD6090,BD6090,BD60,24.955894,91.203257,334.396
+BD60900063,BGD.008.003.008,upazila,3,Madhyanagar,মধ্যনগর,madhyanagar,sylhet/sunamganj/madhyanagar,BD6090,BD6090,BD60,25.090202,91.013266,227.393
+BD60900086,BGD.008.003.009,upazila,3,Shalla,শাল্লা,shalla,sylhet/sunamganj/shalla,BD6090,BD6090,BD60,24.687471,91.258863,258.124
+BD60900087,BGD.008.003.010,upazila,3,Shantiganj,শান্তিগঞ্জ,shantiganj,sylhet/sunamganj/shantiganj,BD6090,BD6090,BD60,24.91238,91.407776,311.513
+BD60900089,BGD.008.003.011,upazila,3,Sunamganj Sadar,সুনামগঞ্জ সদর,sunamganj-sadar,sylhet/sunamganj/sunamganj-sadar,BD6090,BD6090,BD60,25.053876,91.399982,276.394
+BD60900092,BGD.008.003.012,upazila,3,Tahirpur,তাহিরপুর,tahirpur,sylhet/sunamganj/tahirpur,BD6090,BD6090,BD60,25.129014,91.163696,314.088
+BD60910008,BGD.008.004.001,upazila,3,Balaganj,বালাগঞ্জ,balaganj,sylhet/sylhet/balaganj,BD6091,BD6091,BD60,24.688651,91.829921,170.647
+BD60910017,BGD.008.004.002,upazila,3,Beanibazar,বিয়ানীবাজার,beanibazar,sylhet/sylhet/beanibazar,BD6091,BD6091,BD60,24.849348,92.159571,246.215
+BD60910020,BGD.008.004.003,upazila,3,Bishwanath,বিশ্বনাথ,bishwanath,sylhet/sylhet/bishwanath,BD6091,BD6091,BD60,24.834708,91.728141,210.547
+BD60910027,BGD.008.004.004,upazila,3,Companiganj,কোম্পানীগঞ্জ,companiganj,sylhet/sylhet/companiganj,BD6091,BD6091,BD60,25.079918,91.773099,261.432
+BD60910031,BGD.008.004.005,upazila,3,Dakkhin Surma,দক্ষিণ সুরমা,dakkhin-surma,sylhet/sylhet/dakkhin-surma,BD6091,BD6091,BD60,24.81712,91.877129,189.599
+BD60910035,BGD.008.004.006,upazila,3,Fenchuganj,ফেঞ্চুগঞ্জ,fenchuganj,sylhet/sylhet/fenchuganj,BD6091,BD6091,BD60,24.693582,91.96304,112.262
+BD60910038,BGD.008.004.007,upazila,3,Golapganj,গোলাপগঞ্জ,golapganj,sylhet/sylhet/golapganj,BD6091,BD6091,BD60,24.810475,92.018385,272.997
+BD60910041,BGD.008.004.008,upazila,3,Gowainghat,গোয়াইনঘাট,gowainghat,sylhet/sylhet/gowainghat,BD6091,BD6091,BD60,25.081455,91.958958,485.41
+BD60910053,BGD.008.004.009,upazila,3,Jaintapur,জৈন্তাপুর,jaintapur,sylhet/sylhet/jaintapur,BD6091,BD6091,BD60,25.057995,92.104514,269.894
+BD60910059,BGD.008.004.010,upazila,3,Kanaighat,কানাইঘাট,kanaighat,sylhet/sylhet/kanaighat,BD6091,BD6091,BD60,24.993222,92.219115,402.183
+BD60910060,BGD.008.004.011,upazila,3,Osmaninagar,ওসমানী নগর,osmaninagar,sylhet/sylhet/osmaninagar,BD6091,BD6091,BD60,24.703362,91.731946,215.142
+BD60910062,BGD.008.004.012,upazila,3,Sylhet Sadar,সিলেট সদর,sylhet-sadar,sylhet/sylhet/sylhet-sadar,BD6091,BD6091,BD60,24.94434,91.845862,295.664
+BD60910094,BGD.008.004.013,upazila,3,Zakiganj,জকিগঞ্জ,zakiganj,sylhet/sylhet/zakiganj,BD6091,BD6091,BD60,24.925317,92.36786,264.397
